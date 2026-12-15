@@ -1,6 +1,8 @@
-# SCARAB 300 · R1
+# SCARAB 300
 
-![SCARAB mechanical assembly](06%20-%20Images/overview.png)
+### R1 CoreXY Mechanical 3D Printer Platform
+
+![SCARAB mechanical assembly](assets/screenshots/overview.png)
 
 **A budget-focused CoreXY mechanical platform for builders who want to understand and improve their own printer.**
 
@@ -10,7 +12,63 @@ SCARAB provides the structure, motion system, moving bed and direct-drive toolhe
 
 **R1 is the first published release.** This is a mechanical prototype with digital checks. Physical assembly, print performance, load capacity and thermal behaviour still require testing.
 
-## The story
+
+---
+
+## Table of Contents
+
+- [Quick Start](#quick-start)
+- [What This Project Contains](#what-this-project-contains)
+- [Why This Project Exists](#why-this-project-exists)
+- [Design Overview](#design-overview)
+- [Builder-Supplied Electronics](#builder-supplied-electronics)
+- [Key Files](#key-files)
+- [Folder Structure](#folder-structure)
+- [Build Preparation](#build-preparation)
+- [Build Sequence](#build-sequence)
+- [The 400 mm Layout](#the-400-mm-layout)
+- [Workshop Reference](#workshop-reference)
+- [Parts and Sourcing](#parts-and-sourcing)
+- [Lift Checks](#lift-checks)
+- [Validation Performed](#validation-performed)
+- [Project Screenshots](#project-screenshots)
+- [Full Manual Preview](#full-manual-preview)
+- [Credits and References](#credits-and-references)
+- [Contributions and Build Reports](#contributions-and-build-reports)
+- [Release History](#release-history)
+
+---
+
+## Quick Start
+
+1. Download the repository with **Code → Download ZIP**, or clone it.
+
+   ```bash
+   git clone https://github.com/danyalwg/Scarab.git
+   ```
+
+2. Read [the assembly manual](docs/SCARAB_300_R1_Assembly.pdf), starting with its fit checks.
+3. Review [the BOM workbook](data/bom/SCARAB_300_R1_BOM.xlsx) and its specifications before ordering.
+4. Open [the STEP model](cad/SCARAB_300_R1.step) in a compatible CAD application.
+5. Print the 56 instances in [stl/](stl) using the [print index](data/checks/Print%20crosscheck.csv).
+6. Follow the assembly sequence, then integrate and commission your electronics.
+
+No Python installation is needed to use this mechanical package.
+
+---
+
+## What This Project Contains
+
+- Complete coloured STEP assembly.
+- 56 printable instances.
+- Shopping CSV and detailed Excel BOM.
+- 94-page illustrated assembly manual.
+- Part mappings and digital check records.
+- Assembly renders and full manual previews.
+
+---
+
+## Why This Project Exists
 
 The project began with a student in his second year of intermediate college, around grade 12, who wanted to build a 3D printer. He approached the project's creator for help. That encounter brought back the experience of being the same age, wanting to build something and having nobody to explain how the design could become a machine.
 
@@ -20,7 +78,9 @@ Sourcing parts in Pakistan, particularly ordinary hardware in Karachi, shaped th
 
 The Afterburner and Clockwork arrangement provides an established toolhead ecosystem. SCARAB integrates an Ender-style MK8 hotend, an adjustable probe mount and a carriage with three LM8UU bearings.
 
-## Design overview
+---
+
+## Design Overview
 
 | Feature | R1 |
 | --- | --- |
@@ -39,22 +99,9 @@ The Afterburner and Clockwork arrangement provides an established toolhead ecosy
 | Printed parts | 56 instances in nine assembly folders |
 | Manual | 94 pages |
 
-## Downloads and repository layout
+---
 
-Use GitHub's Code menu and Download ZIP to obtain the whole project.
-
-| Folder | Contents |
-| --- | --- |
-| [01 - Assembly](01%20-%20Assembly) | PDF manual and logo |
-| [02 - CAD](02%20-%20CAD) | Coloured STEP assembly |
-| [03 - BOM](03%20-%20BOM) | CSV shopping list and detailed Excel workbook |
-| [04 - Print STLs](04%20-%20Print%20STLs) | Printed instances organized by assembly |
-| [05 - Checks](05%20-%20Checks) | Part mappings, mesh checks and contact notes |
-| [06 - Images](06%20-%20Images) | Renders, diagrams and manual previews |
-
-All dimensions are in millimetres. Print each supplied STL once. Separate left/right and repeated instances are already included. Gaps in part numbering are intentional. Download the STEP for use in a CAD viewer. Thread forms and some internal details are simplified.
-
-## Builder-supplied electronics
+## Builder-Supplied Electronics
 
 | Area | Builder responsibility |
 | --- | --- |
@@ -67,83 +114,75 @@ All dimensions are in millimetres. Print each supplied STL once. Separate left/r
 
 Changing motors, bed, hotend or probe can affect fit, loads and travel. Compare replacement dimensions against the assembly and repeat the affected checks.
 
-## Assembly gallery
+---
 
-These are actual illustrations from the supplied manual. They show the design and assembly sequence, rather than a physically completed printer.
+## Key Files
 
-### Frame joints
+Use GitHub's Code menu and Download ZIP to obtain the whole project.
 
-![Frame joints](06%20-%20Images/metal-corners.png)
+| Folder | Contents |
+| --- | --- |
+| [docs](docs) | PDF manual and logo |
+| [cad](cad) | Coloured STEP assembly |
+| [data/bom](data/bom) | CSV shopping list and detailed Excel workbook |
+| [stl](stl) | Printed instances organized by assembly |
+| [data/checks](data/checks) | Part mappings, mesh checks and contact notes |
+| [assets/screenshots](assets/screenshots) | Renders, diagrams and manual previews |
 
-### Bed frame
+All dimensions are in millimetres. Print each supplied STL once. Separate left/right and repeated instances are already included. Gaps in part numbering are intentional. Download the STEP for use in a CAD viewer. Thread forms and some internal details are simplified.
 
-![Bed frame](06%20-%20Images/bed-frame.png)
+---
 
-### Z bearing clamp
+## Folder Structure
 
-![Z bearing clamp](06%20-%20Images/z-bearing-clamp.png)
+```text
+Scarab/
+|-- README.md
+|-- .gitignore
+|-- .gitattributes
+|-- Voron-LICENSE.md
+|-- cad/
+|   `-- SCARAB_300_R1.step
+|-- stl/
+|   `-- nine assembly folders containing 56 printed instances
+|-- data/
+|   |-- bom/
+|   |   |-- SCARAB_300_R1_BOM.csv
+|   |   `-- SCARAB_300_R1_BOM.xlsx
+|   `-- checks/
+|       |-- Contact review.csv
+|       |-- Order crosscheck.csv
+|       `-- Print crosscheck.csv
+|-- docs/
+|   `-- SCARAB_300_R1_Assembly.pdf
+`-- assets/
+    |-- Scarab.svg
+    `-- screenshots/
+```
 
-### T8 nut mount
+STL part IDs and assembly folder numbers match the manual. Gaps in those numbers are intentional.
 
-![T8 nut mount](06%20-%20Images/t8-mount.png)
+---
 
-### Lead screw coupling
-
-![Lead screw coupling](06%20-%20Images/lead-screw.png)
-
-### Bed stack
-
-![Bed stack](06%20-%20Images/bed-stack.png)
-
-### Idler section
-
-![Idler section](06%20-%20Images/idler-section.png)
-
-### X beam
-
-![X beam](06%20-%20Images/x-beam.png)
-
-### Rod installation
-
-![Rod installation](06%20-%20Images/rod-installation.png)
-
-### Carriage
-
-![Carriage](06%20-%20Images/carriage.png)
-
-### Probe slide
-
-![Probe slide](06%20-%20Images/probe-slide.png)
-
-### MK8 hotend
-
-![MK8 hotend](06%20-%20Images/mk8-hotend.png)
-
-### Direct drive
-
-![Direct drive](06%20-%20Images/direct-drive.png)
-
-### Cooling
-
-![Cooling](06%20-%20Images/cooling.png)
-
-### Belt routing
-
-![Belt routing](06%20-%20Images/belt-routing.png)
-
-### Probe clearance
-
-![Probe clearance](06%20-%20Images/probe-clearance.png)
-
-## Start here
+## Build Preparation
 
 1. Open the manual at page 2. Select a chapter or use PDF bookmarks. Start with pages 3–7 for fit checks, tools, cut lengths and one trial corner.
 2. Use **Qty** in the shopping list or CSV and subtract what you already have. The fasteners are grouped by M5, M3 and M2. The **Specifications** tab lists BOM numbers, required quantities, spares and fit checks. Qty already includes spares. Each of the 19 loose fastener lines includes at least two extras or 10% rounded up, whichever is larger. Lines 96–98 cover backup hardware for bought assemblies. Confirm actual kit contents. Electronics, wiring and firmware are separate.
-3. Print the 56 files in the nine assembly folders once each, in mm at 100%. Left and right copies are included. Numbers are stable and have gaps. See the [print index](05%20-%20Checks/Print%20crosscheck.csv) or pages 88–93. Follow the supplied print index and use the matching R1 files.
+3. Print the 56 files in the nine assembly folders once each, in mm at 100%. Left and right copies are included. Numbers are stable and have gaps. See the [print index](data/checks/Print%20crosscheck.csv) or pages 88–93. Follow the supplied print index and use the matching R1 files.
 4. Use one heat-resistant PC blend for all structural prints. This is a proposed material choice. Start with the inserts, tapped T8 arm and a bearing fit. Confirm your printer, drying, bed and enclosure can meet the selected grade’s requirements. Check large braces for distortion. See [one manufacturer's example](https://prusament.com/materials/prusament-pc-blend/). Slice before buying filament. Four 1 kg spools are an allowance, not a measured consumption. Check layer orientation, wall strength, bridges, support removal and the duct outlets in the slicer.
 5. Keep the moving bed restrained independently until the complete lift has been checked. Build the toolhead on the bench. Leave the rear cap off until both belt tails at each height and the three X bearings are in place.
 
-## The 400 mm layout
+---
+
+## Build Sequence
+
+Begin with sample bearing and fastener fits. Cut and label the frame members, build the base, install the lift and moving bed frame, and close the roof around the guides. Follow the illustrated rod-entry sequence when fitting the X beam. Build the toolhead on the bench, install it, route the belts and check cold movement.
+
+Measurements refer to specific cut ends and reference faces. Use the reference shown in each drawing. Record the first-build measurements on the manual's worksheet.
+
+---
+
+## The 400 mm Layout
 
 Buy eight identical Ø8 × 400 mm hardened, ground smooth shafts and two unmachined 400 mm Tr8×8 lead screws. The 440 and 460 mm cuts are **2020 frame extrusions**. Keep those cuts to preserve the roof and the bed clearances.
 
@@ -153,7 +192,9 @@ Buy eight identical Ø8 × 400 mm hardened, ground smooth shafts and two unmachi
 - Use ordinary M3 and M5 flat washers. The CAD examples are 0.5 and 1 mm thick respectively. Test an X lock, one angle and one frame joint with your local washers to check grip and screw reach. Never stack washers at an idler.
 - Each of the eight idlers bears against two Ø7 raised rings integrated into the prints. Clean away support residue. Trial fit one wheel before printing the full set. Reject contact on the rotating shield or flange, binding, looseness or crushing of the rings.
 
-## Workshop reference
+---
+
+## Workshop Reference
 
 | Manual pages | Measure from | Check |
 | --- | --- | --- |
@@ -167,7 +208,9 @@ Buy eight identical Ø8 × 400 mm hardened, ground smooth shafts and two unmachi
 | 78–85 | Jaw pockets and nozzle | Route lower belt first, check both slide adjusters and test actual probe stow, deployment and trigger. |
 | 86–93 | Inventory | 288 separate screws in 11 specifications. Hardware and numbered print references. |
 
-## Check samples before bulk orders
+---
+
+## Parts and Sourcing
 
 | Part | What to match at the shop |
 | --- | --- |
@@ -183,7 +226,9 @@ Buy eight identical Ø8 × 400 mm hardened, ground smooth shafts and two unmachi
 
 These links identify dimensions and sourcing leads. They do not confirm stock in Karachi or a fit for every supplier variant. The screw listing was out of stock when checked. The 400 mm length and the photographs alone cannot establish the thread lead.
 
-## Check the lift before adding weight
+---
+
+## Lift Checks
 
 The two screws move a square bed guided by four Ø8 rods. Each upper 608 provides radial guidance only. The two steel balls are a design choice for axial contact between the screw ends and motor shafts. There is no upper thrust lock. The motor bearings must accept the load. NEMA 17 defines a frame size and does not establish an axial rating.
 
@@ -191,15 +236,111 @@ The two screws move a square bed guided by four Ø8 rods. Each upper 608 provide
 2. Weigh the complete moving assembly including the heaviest intended print. At rest, an evenly centred load of mass m kg puts about 9.81 × m / 2 newtons on each shaft. Off-centre loads, acceleration and binding can raise one side considerably. Check actual reactions and supplier axial limits. No working load is established.
 3. Test under independent catches and check dial-indicator readings after repeated lifts and holds. Inspect the ball seats for dents, clamps for slip and printed arms for creep. Reject any combination that settles or binds. Four-start screws can back-drive. Keep hands clear and support the bed before removing drive torque. Repeat these checks after upgrades.
 
-## What the digital checks cover
+---
 
-- R1 reopened with 974 occurrences in seven groups. The [order crosscheck](05%20-%20Checks/Order%20crosscheck.csv) allocates every occurrence once. A kit or length of stock can account for several solids. The print-stock line includes the hinge offcut.
-- The [contact list](05%20-%20Checks/Contact%20review.csv) carries forward unchanged joints and updates the modified pairs. It records nominal intersections, including the eight screw envelopes in the tapped T8 pilots. It is a fit checklist, not proof of strength or a guarantee of zero interference.
+## Validation Performed
+
+- R1 reopened with 974 occurrences in seven groups. The [order crosscheck](data/checks/Order%20crosscheck.csv) allocates every occurrence once. A kit or length of stock can account for several solids. The print-stock line includes the hinge offcut.
+- The [contact list](data/checks/Contact%20review.csv) carries forward unchanged joints and updates the modified pairs. It records nominal intersections, including the eight screw envelopes in the tapped T8 pilots. It is a fit checklist, not proof of strength or a guarantee of zero interference.
 - A nominal clearance check sampled X and Y on a 13 × 13 grid at 25 mm intervals and Z at 13 heights. No new rigid-body travel conflict was detected at those samples. Ten intermediate positions per side were checked for the rod entry sequence with rear stops parked 15 mm forward. These checks exclude flexible belt dynamics, actual switch trip points, tool access during insertion, stiffness, thermal growth and manufacturing variation. Verify a cold manual sweep before use.
 - Each exported STL was checked for one closed solid, positive volume and no detected triangle self-intersections. After matching orientation, the largest sampled surface deviation against the CAD tessellation was under 0.038 mm. This is a sampled export check only. Slicer settings and material shrinkage need separate validation.
 - Test the T8 attachment carefully. The spring envelope is about Ø12.86 in a Ø13.3 passage, with roughly 0.19 mm nominal radial clearance to the nearest screw shank. Test the actual spring, brass flange, printed threads and screw retention under restraint before relying on the lift.
 
-## Design sources and sharing
+---
+
+## Project Screenshots
+
+These are actual illustrations from the supplied manual. They show the design and assembly sequence, rather than a physically completed printer.
+
+### Frame joints
+
+![Frame joints](assets/screenshots/metal-corners.png)
+
+### Bed frame
+
+![Bed frame](assets/screenshots/bed-frame.png)
+
+### Z bearing clamp
+
+![Z bearing clamp](assets/screenshots/z-bearing-clamp.png)
+
+### T8 nut mount
+
+![T8 nut mount](assets/screenshots/t8-mount.png)
+
+### Lead screw coupling
+
+![Lead screw coupling](assets/screenshots/lead-screw.png)
+
+### Bed stack
+
+![Bed stack](assets/screenshots/bed-stack.png)
+
+### Idler section
+
+![Idler section](assets/screenshots/idler-section.png)
+
+### X beam
+
+![X beam](assets/screenshots/x-beam.png)
+
+### Rod installation
+
+![Rod installation](assets/screenshots/rod-installation.png)
+
+### Carriage
+
+![Carriage](assets/screenshots/carriage.png)
+
+### Probe slide
+
+![Probe slide](assets/screenshots/probe-slide.png)
+
+### MK8 hotend
+
+![MK8 hotend](assets/screenshots/mk8-hotend.png)
+
+### Direct drive
+
+![Direct drive](assets/screenshots/direct-drive.png)
+
+### Cooling
+
+![Cooling](assets/screenshots/cooling.png)
+
+### Belt routing
+
+![Belt routing](assets/screenshots/belt-routing.png)
+
+### Probe clearance
+
+![Probe clearance](assets/screenshots/probe-clearance.png)
+
+---
+
+## Full Manual Preview
+
+Every page appears below. Download the PDF for full-size dimensions and navigation.
+
+![Manual pages, sheet 1](assets/screenshots/manual-review-01.png)
+
+![Manual pages, sheet 2](assets/screenshots/manual-review-02.png)
+
+![Manual pages, sheet 3](assets/screenshots/manual-review-03.png)
+
+![Manual pages, sheet 4](assets/screenshots/manual-review-04.png)
+
+![Manual pages, sheet 5](assets/screenshots/manual-review-05.png)
+
+![Manual pages, sheet 6](assets/screenshots/manual-review-06.png)
+
+![Manual pages, sheet 7](assets/screenshots/manual-review-07.png)
+
+![Manual pages, sheet 8](assets/screenshots/manual-review-08.png)
+
+---
+
+## Credits and References
 
 This is an independent adaptation. Changes include the 400 mm shaft seats, printed idler rings, frame size, bed and lift integration, carriage, adjustable probe, MK8 cooling outlets, hardware representations, assembly drawings and Scarab markings.
 
@@ -207,40 +348,16 @@ This is an independent adaptation. Changes include the 400 mm shaft seats, print
 - [Voron Design](https://github.com/VoronDesign/Voron-1) supplies the Voron 1.8 and Afterburner design references. See [the supplied licence](Voron-LICENSE.md) and [Voron 2.4](https://github.com/VoronDesign/Voron-2) for the bed-mount reference.
 - The supplied MK8 front and rear modifications are associated with [Printables model 164700](https://www.printables.com/model/164700). Confirm the original author, permission to modify and redistribute, and required notices before further redistribution. Check source-file obligations and compatibility of all included licences. This folder has no blanket redistribution clearance.
 
+---
 
-## Build sequence
-
-Begin with sample bearing and fastener fits. Cut and label the frame members, build the base, install the lift and moving bed frame, and close the roof around the guides. Follow the illustrated rod-entry sequence when fitting the X beam. Build the toolhead on the bench, install it, route the belts and check cold movement.
-
-Measurements refer to specific cut ends and reference faces. Use the reference shown in each drawing. Record the first-build measurements on the manual's worksheet.
-
-## Full manual previews
-
-Every page appears below. Download the PDF for full-size dimensions and navigation.
-
-![Manual pages, sheet 1](06%20-%20Images/manual-review-01.png)
-
-![Manual pages, sheet 2](06%20-%20Images/manual-review-02.png)
-
-![Manual pages, sheet 3](06%20-%20Images/manual-review-03.png)
-
-![Manual pages, sheet 4](06%20-%20Images/manual-review-04.png)
-
-![Manual pages, sheet 5](06%20-%20Images/manual-review-05.png)
-
-![Manual pages, sheet 6](06%20-%20Images/manual-review-06.png)
-
-![Manual pages, sheet 7](06%20-%20Images/manual-review-07.png)
-
-![Manual pages, sheet 8](06%20-%20Images/manual-review-08.png)
-
-## Contributions and build reports
+## Contributions and Build Reports
 
 Open an issue with the part ID, manual page, measurements and photographs of the problem. For printed fit problems, include material, print settings and actual hardware dimensions. For movement problems, identify the position and the contacting parts.
 
 Proposed modifications should include design files, STLs, hardware changes and evidence of fit and retained travel. Report any loss of travel or change in load. Physical build reports help establish what the digital model cannot prove.
 
-## Release history
+---
+
+## Release History
 
 R1 is the initial published mechanical package. Future releases should identify changed dimensions, BOM quantities and printed parts that need replacement. Build from one consistent release.
-

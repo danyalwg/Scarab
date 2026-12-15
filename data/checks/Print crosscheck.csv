@@ -1,4 +1,4 @@
-﻿Print once each,R1 STEP occurrence,Folder under 04 - Print STLs,Triangles,Mesh status,Shell count,Volume mm3,Self-intersecting pairs,Max sorted size delta vs STEP mm,SHA256,Assembly page,Material
+﻿Print once each,R1 STEP occurrence,Folder under stl,Triangles,Mesh status,Shell count,Volume mm3,Self-intersecting pairs,Max sorted size delta vs STEP mm,SHA256,Assembly page,Material
 01_Foot_Front_Left.stl,#136347,01 - Frame and feet,4368,No error,1,113906.67,0,2.2888183963232223e-05,a76bc403c28d28bb95402424e52b64258160c30515266712ddbed26b3fdd55a3,14,PC blend
 02_Foot_Front_Right.stl,#136387,01 - Frame and feet,4698,No error,1,113894.58,0,2.2698783453733995e-05,cfe47eb97bd9c694ec80d91c06a3c5eac4fc09f61eaba426e4337fb43f5d2b0e,14,PC blend
 03_Foot_Rear_01.stl,#136352,01 - Frame and feet,6580,No error,1,75146.12,0,1.8939999790745787e-07,25a8724147464b2070b6bc03881074825fadd4d37064bc8218f256d67432398e,14,PC blend
