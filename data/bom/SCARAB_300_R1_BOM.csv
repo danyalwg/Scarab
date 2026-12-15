@@ -1,11 +1,11 @@
 ﻿Category,Description,Qty,Notes
 Fasteners (M5),M5 × 35 button head (BHCS),6,Moving idlers (2 spare)
 ,M5 × 25 button head (BHCS),6,Front idlers (2 spare)
-,M5 × 12 button head (BHCS),118,"Frame, guides and bed arms (11 spare)"
+,M5 × 12 button head (BHCS),123,"Frame, guides, bed arms and Z mount side flanges (12 spare)"
 ,M5 × 10 button head (BHCS),87,"Angles, guides and mounts (8 spare)"
 ,"M5 hex nut, 8 mm across flats",10,"Idler axle nuts, 4 mm high (2 spare)"
-,"M5 hammer T-nut, 2020 slot 6",205,Quarter-turn type for 6 mm slots (19 spare)
-,M5 plain flat washer,153,Frame and cast angles (14 spare)
+,"M5 hammer T-nut, 2020 slot 6",209,Quarter-turn type for 6 mm slots (19 spare)
+,M5 plain flat washer,158,"Frame, cast angles and Z mount side flanges (15 spare)"
 Fasteners (M3),"M3 × 40 socket cap (SHCS), full thread",5,0.5 mm pitch for probe and MK8 (2 spare)
 ,M3 × 20 socket cap (SHCS),17,Full thread for adjusters (2 spare)
 ,M3 × 16 socket cap (SHCS),29,"Rod clamps, carriage and toolhead (3 spare)"
@@ -19,7 +19,7 @@ Fasteners (M3),"M3 × 40 socket cap (SHCS), full thread",5,0.5 mm pitch for prob
 ,"M3 heat-set insert, Ø4.5 × 4 mm",30,One size throughout (3 spare)
 Fasteners (M2),M2 × 8 socket cap (SHCS),6,X and Y limit switches (2 spare)
 Kit spares,Spare GT2 pulley grub screws,2,Match the pulley supplied
-,Spare coupling clamp screws,2,Match the coupling supplied
+,Spare rigid coupling grub screws,2,Match the rigid coupling supplied
 ,BMG fastener spare set,1,"Hob lock, pinion lock, screw and spring"
 Motion,"GT2 drive pulley, 20T, 5 mm bore",2,"6 mm belt, two locks per pulley"
 ,"GT2 toothed idler, 20T, 5 mm bore",6,"6 mm belt, 8.5 mm inner stack"
@@ -31,8 +31,7 @@ Motion,"GT2 drive pulley, 20T, 5 mm bore",2,"6 mm belt, two locks per pulley"
 ,"Smooth shaft, Ø8 h6 × 400 mm",8,"Hardened and ground, 2 X, 2 Y, 4 Z"
 ,"Tr8×8 lead screw, 400 mm, right hand",2,"Four starts, 8 mm lead, unmachined"
 ,Tr8×8 brass anti-backlash nut and spring set,2,"Ø22 flange, four holes on Ø16 circle"
-,"Flexible clamp coupling, 5 to 8 mm",2,Ø19 × 25 mm with open centre
-,"Solid bearing steel ball, Ø6 mm",4,Two fitted and two spare
+,"Rigid shaft coupling, 5 to 8 mm",2,"D14 x L25, supplied grub screws"
 Motors,"NEMA 17 XY motor, 1.8°",2,"42 × 40 mm, Ø5 × 20 mm D shaft"
 ,"NEMA 17 Z motor, 1.8°",2,Check axial load rating and shaft end
 ,"NEMA 17 Clockwork 1 direct drive, 1.8°",1,"20 mm body, Ø5 × 20 mm shaft"

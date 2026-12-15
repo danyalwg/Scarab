@@ -194,6 +194,25 @@ Buy eight identical Ø8 × 400 mm hardened, ground smooth shafts and two unmachi
 
 ---
 
+
+### Z alignment marks
+
+Parts **40 and 41** (Z motor mounts) and **64 and 65** (upper 608 retainers) have alignment V notches. Motor notches are cut into the bottom of the outside flange; the upper retainers use their outside plate edge. Their apices identify the lead-screw station.
+
+Mark **195 mm from the front cut** on each lower side rail and matching roof rail. Extend each line onto the outside face, then align the V apex with it. Each motor mount has two top M5×10 screws and two side M5×12 screws with plain M5 washers, all at 176 and 214 mm. Side holes are Z10 above the rail bottom. Two underside ribs reinforce the mount while leaving the motor back open. The four M3×12 motor screws use Ø6.8 × 5 deep, flat-bottomed seats with 7 mm of plate below them. Check 5 mm engagement in your motor. Upper-retainer screws sit at 182 and 208 mm. Check the shaft and bearing centres as well as the marks before tightening.
+
+The notch is nominally 3 mm wide and 1.5 mm deep. It assists positioning along the rail. It does not establish shaft perpendicularity or correct extrusion squareness.
+
+![Z motor mount alignment notch](assets/screenshots/z-motor-alignment.png)
+
+![Ribbed Z motor mount, underside](assets/screenshots/z-motor-reinforcement.png)
+
+The six bed mounts (36–39, 42, 43) have V notches along their inner tab edges. With the bed frame inverted, mark **20 / 110 / 200 mm from the front cut of each 220 mm side rail**, extend the marks onto the lower inside edge, and align front bearing / T8 nut / rear bearing mounts respectively. Check the axes as well as the marks.
+
+![Bed mount alignment](assets/screenshots/bed-mount-alignment.png)
+
+![Upper lead-screw retainer alignment notch](assets/screenshots/z-retainer-alignment.png)
+
 ## Workshop Reference
 
 | Manual pages | Measure from | Check |
@@ -201,12 +220,12 @@ Buy eight identical Ø8 × 400 mm hardened, ground smooth shafts and two unmachi
 | 8–15, 29–36 | Bottom of posts and labelled cut ends | 500 × 480 × 441 frame. 693.1 diagonals in plan. Three metal angles in each of eight corners plus the four bed angles. |
 | 16–20, 30 | Front cut of each 440 | Smooth rods at 105 and 285. Motor and top bearing at 195. Motor shaft 32.04 in from outer side. |
 | 21–28 | Front cut of each 220 | Arm centres 20, 110 and 200. Four M3 × 12 into tapped plastic per brass flange. No inserts in these pilots. |
-| 37–39 | Post bottoms | Guides 20–420. Tr8×8 screws 39–439. Couplings 23–48 with Ø6 balls between 33 and 39. |
+| 37–39 | Post bottoms | Guides 20–420. Tr8×8 screws 39–439. Rigid couplings 23–48. Motor shaft ends at 33; screw ends at 39, leaving a 6 mm gap. |
 | 40–42 | Machine-left end of each 260 | M3 slot nuts at 10 and 250. PEEK spacers 4 high on both crossrails. |
 | 43–55 | Roof top | Y rods 38 above. X rods 14 and 64 above. Left drive belt 54.25 above and right 23.25. |
 | 56–77 | Toolhead bench | Fit 27 identical M3 inserts. Check the short liner against the actual MK8 and Clockwork before closing. |
 | 78–85 | Jaw pockets and nozzle | Route lower belt first, check both slide adjusters and test actual probe stow, deployment and trigger. |
-| 86–93 | Inventory | 288 separate screws in 11 specifications. Hardware and numbered print references. |
+| 86–93 | Inventory | 292 separate screws in 11 specifications. Hardware and numbered print references. |
 
 ---
 
@@ -214,12 +233,12 @@ Buy eight identical Ø8 × 400 mm hardened, ground smooth shafts and two unmachi
 
 | Part | What to match at the shop |
 | --- | --- |
-| 2020 and slot nuts | Test both thread sizes in one offcut. The 10 × 5.8 body must turn across the 6 slot, catch both lips and clamp before the screw bottoms out. Buy 205 M5 and six M3. |
+| 2020 and slot nuts | Test both thread sizes in one offcut. The 10 × 5.8 body must turn across the 6 slot, catch both lips and clamp before the screw bottoms out. Buy 209 M5 and six M3. |
 | [Cast corners](https://electrobes.com/product/2020-aluminum-corner-for-extrusion-rod/) | 20 × 20 × 17. Check the leg thickness, slot reach and access for the key. Reject locating tabs that hold a face off the profile. |
 | [M3 inserts](https://electrobes.com/product/m3-m4-m5-heat-set-threaded-inserts/) | Ø4.5 × 4. Test one in a Ø4.05 pilot in your chosen PC blend. Check seating, thread engagement and pullout before making a full set. |
 | [400 mm screws](https://www.diyautomation.pk/products/t8-8-400mm-round-nut) | Right-hand Tr8×8 with four starts. Match both spring-loaded nuts. Rotate one turn and measure 8 mm of travel. A [different 400 mm product](https://hallroadlahore.pk/products/t8-400mmx8mm-threaded-rod-with-brass-nut-in-pakistan) specifies only 2 mm per turn. |
 | [Spring nut drawing, pp. 1–2](https://www.handsontec.com/dataspecs/Anti-backlash-T-nut.pdf) | Two 15 mm halves, Ø22 × 4 flange, four M3 holes on Ø16, Ø10.3 body and Ø14 follower. Match the keyed halves, test the four flange screws and compress the spring before engaging threads. The drawing gives no fixed operating preload. CAD shows a 28 mm assembled example with 2 mm tab overlap. Check the actual tabs stay engaged without bottoming and the spring moves freely in the Ø13.3 passage. |
-| [5 to 8 coupling](https://hallroadlahore.pk/products/5x8mm-flexible-coupling-shaft-in-pakistan) | Ø19 × 25 outside. Require split clamps, open centre, flat solid shaft ends, 10 mm motor grip and 9 mm screw grip. Verify the actual bore, clamp capacity and internal clearance for the ball. |
+| [Rigid 5-to-8 mm coupling](https://www.servline.com.pk/products/gernal-items-fixed-coupling-d14-25-5-8) | Ø14 × 25 aluminium with supplied grub screws. Set 10 mm motor insertion and 9 mm lead-screw insertion. Verify actual bore depths, fixing dimensions and axial retention. CAD screw positions and M4 fixing envelopes are nominal. No loose ball is used. |
 | [608-2Z](https://cdn.skfmediahub.skf.com/api/public/0901d196802809de/pdf_preview_medium/0901d196802809de_pdf_preview_medium.pdf#page=322) | 8 × 22 × 7. The upper guide holds the outer race. Reject a lead screw that binds in the bore or forces the guide sideways. |
 | Bed | 310 × 310 × 3 with four plain insulated Ø4.2 holes on a 240 square. The 12 screw goes through 3 of plate and 4 of spacer, leaving 5 below the rail face. Verify thermal movement and flat contact. Punch Ø10 reliefs only in the loose 2 mm magnet. A 1.65 button leaves 0.35 nominal under the sheet. |
 | MK8 and 3D Touch | Measure 53 from red top to tip. Probe lengths 41.5 and 46.5 are unpowered estimates. Adjust the slide for the actual nozzle. Prove the powered pin triggers first and clears the bed when stowed. |
@@ -230,20 +249,21 @@ These links identify dimensions and sourcing leads. They do not confirm stock in
 
 ## Lift Checks
 
-The two screws move a square bed guided by four Ø8 rods. Each upper 608 provides radial guidance only. The two steel balls are a design choice for axial contact between the screw ends and motor shafts. There is no upper thrust lock. The motor bearings must accept the load. NEMA 17 defines a frame size and does not establish an axial rating.
+The two screws move a square bed guided by four Ø8 rods. Each upper 608 provides radial guidance only. Rigid couplings secure the motor shafts to the lead screws. The shaft ends remain 6 mm apart, so axial force passes through the coupling fixings. There is no upper thrust lock. The motor bearings must accept the load. NEMA 17 defines a frame size and does not establish an axial rating.
 
-1. Restrain both sides independently. Check that neither shaft has a centre hole, the ball seats, the hubs grip and the flexure stays clear. Mark the shaft and both hubs. With the bed supported, turn both screws by hand. Stop if the spring winds up, a tab disengages or the upper guide forces a bend.
+1. Restrain both sides independently. Verify the coupling grips both shafts at the specified insertion depths. Mark each shaft at its coupling. With the bed supported, turn both screws by hand and check for winding springs, misalignment or displaced marks. The coupling must retain the load without axial slip.
 2. Weigh the complete moving assembly including the heaviest intended print. At rest, an evenly centred load of mass m kg puts about 9.81 × m / 2 newtons on each shaft. Off-centre loads, acceleration and binding can raise one side considerably. Check actual reactions and supplier axial limits. No working load is established.
-3. Test under independent catches and check dial-indicator readings after repeated lifts and holds. Inspect the ball seats for dents, clamps for slip and printed arms for creep. Reject any combination that settles or binds. Four-start screws can back-drive. Keep hands clear and support the bed before removing drive torque. Repeat these checks after upgrades.
+3. Test under independent catches and check dial-indicator readings after repeated lifts and holds. Inspect the coupling fixings for slip and printed arms for creep. Reject any combination that settles or binds. Four-start screws can back-drive. Keep hands clear and support the bed before removing drive torque. Repeat these checks after upgrades.
 
 ---
 
 ## Validation Performed
 
-- R1 reopened with 974 occurrences in seven groups. The [order crosscheck](data/checks/Order%20crosscheck.csv) allocates every occurrence once. A kit or length of stock can account for several solids. The print-stock line includes the hinge offcut.
+- R1 reopened with 980 occurrences in seven groups. The [order crosscheck](data/checks/Order%20crosscheck.csv) allocates every occurrence once. A kit or length of stock can account for several solids. The print-stock line includes the hinge offcut.
 - The [contact list](data/checks/Contact%20review.csv) carries forward unchanged joints and updates the modified pairs. It records nominal intersections, including the eight screw envelopes in the tapped T8 pilots. It is a fit checklist, not proof of strength or a guarantee of zero interference.
 - A nominal clearance check sampled X and Y on a 13 × 13 grid at 25 mm intervals and Z at 13 heights. No new rigid-body travel conflict was detected at those samples. Ten intermediate positions per side were checked for the rod entry sequence with rear stops parked 15 mm forward. These checks exclude flexible belt dynamics, actual switch trip points, tool access during insertion, stiffness, thermal growth and manufacturing variation. Verify a cold manual sweep before use.
 - Each exported STL was checked for one closed solid, positive volume and no detected triangle self-intersections. After matching orientation, the largest sampled surface deviation against the CAD tessellation was under 0.038 mm. This is a sampled export check only. Slicer settings and material shrinkage need separate validation.
+- The current Z update passed solid validity, placement and modified-part intersection checks. The ten revised STL meshes are closed single solids with no detected self-intersections. Shaft and lead-screw positions are retained. Physical coupling retention still requires testing.
 - Test the T8 attachment carefully. The spring envelope is about Ø12.86 in a Ø13.3 passage, with roughly 0.19 mm nominal radial clearance to the nearest screw shank. Test the actual spring, brass flange, printed threads and screw retention under restraint before relying on the lift.
 
 ---
@@ -360,4 +380,4 @@ Proposed modifications should include design files, STLs, hardware changes and e
 
 ## Release History
 
-R1 is the initial published mechanical package. Future releases should identify changed dimensions, BOM quantities and printed parts that need replacement. Build from one consistent release.
+R1 is the initial published mechanical package. Its current files include the ten Z and bed alignment notches, reinforced motor mounts with flat-bottomed motor seats, and rigid couplings without loose steel balls. Reprint parts 36–43, 64 and 65 if using the earlier R1 print files. Future releases should identify changed dimensions, BOM quantities and printed parts that need replacement. Build from one consistent release.
