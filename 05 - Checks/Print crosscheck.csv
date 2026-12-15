@@ -1,0 +1,57 @@
+﻿Print once each,R1 STEP occurrence,Folder under 04 - Print STLs,Triangles,Mesh status,Shell count,Volume mm3,Self-intersecting pairs,Max sorted size delta vs STEP mm,SHA256,Assembly page,Material
+01_Foot_Front_Left.stl,#136347,01 - Frame and feet,4368,No error,1,113906.67,0,2.2888183963232223e-05,a76bc403c28d28bb95402424e52b64258160c30515266712ddbed26b3fdd55a3,14,PC blend
+02_Foot_Front_Right.stl,#136387,01 - Frame and feet,4698,No error,1,113894.58,0,2.2698783453733995e-05,cfe47eb97bd9c694ec80d91c06a3c5eac4fc09f61eaba426e4337fb43f5d2b0e,14,PC blend
+03_Foot_Rear_01.stl,#136352,01 - Frame and feet,6580,No error,1,75146.12,0,1.8939999790745787e-07,25a8724147464b2070b6bc03881074825fadd4d37064bc8218f256d67432398e,14,PC blend
+04_Foot_Rear_02.stl,#136392,01 - Frame and feet,6580,No error,1,75146.12,0,1.8939999790745787e-07,0c5ab474ae927bdbf2669cf1c77835f200372c6aa97d93dda43f55d77141b927,14,PC blend
+05_Idler_Front_Left.stl,#136357,04 - CoreXY towers and clamps,9678,No error,1,94531.96,0,5.77049837602317e-06,da7141e558c8240bc24bd441a76bebce0c62cb8c7a9fe1fe20195a6094a1aebc,31,PC blend
+06_Idler_Front_Left_Clamp.stl,#136362,04 - CoreXY towers and clamps,772,No error,1,2090.47,0,2.2351738948600541e-07,d253653accfe11752d0ede0e7560000fee2304a307ea1f8160837986ff085f94,53,PC blend
+07_Idler_Front_Right.stl,#136397,04 - CoreXY towers and clamps,10518,No error,1,95486.79,0,3.561368998816761e-05,a29a4193ff32f4f7e0ae97d9485e53740cba4d43fafb1c036f39178bafea2c5a,31,PC blend
+08_Idler_Front_Right_Clamp.stl,#136402,04 - CoreXY towers and clamps,772,No error,1,2090.47,0,8.344650268554688e-07,647fe26975accce75ab625ab0dbe336775bd86e78507eb5b0b3db71c29419c63,53,PC blend
+09_Stepper_Mount_Rear_Left.stl,#136367,04 - CoreXY towers and clamps,7256,No error,1,153765.63,0,3.934869499744309e-05,bbaff6b576db0bc328bd8fa59f7e5b2706bf9435652bc23965640eb06b3aacb3,35,PC blend
+10_Stepper_Mount_Rear_Left_Clamp.stl,#136372,04 - CoreXY towers and clamps,700,No error,1,3050.68,0,5.684341886080802e-14,f835c8200be4ae65f7b18696753c57ff221260018531bc5cc2b7a27464273b43,54,PC blend
+11_Stepper_Mount_Rear_Right.stl,#136407,04 - CoreXY towers and clamps,7986,No error,1,127679.29,0,7.203423763257888e-06,a279eaf9e9d8866cec99e050fc3b34ae1de1fddda113d453e38d13f0761e0579,35,PC blend
+12_Stepper_Mount_Rear_Right_Clamp.stl,#136412,04 - CoreXY towers and clamps,700,No error,1,3050.68,0,8.526512829121202e-14,c137f7c61737bc3b1a32721a636476a0f0411f4625550c5aa2919e345185df27,54,PC blend
+13_Frame_Brace_01.stl,#136377,01 - Frame and feet,4572,No error,1,54170.71,0,1.6366949466828373e-06,e1be2d0f8bc1ac8755b80a9c92d52ff435acad38c258671a4ea6d95d208d0bf0,15,PC blend
+14_Frame_Brace_02.stl,#136417,01 - Frame and feet,4572,No error,1,54170.71,0,1.6366949466828373e-06,9abbf372b3304b802d4534f26d0dd5b2b264b0c8db9efd000639df34c2a340b4,15,PC blend
+15_Frame_Brace_03.stl,#136382,01 - Frame and feet,4572,No error,1,54170.71,0,1.6366949466828373e-06,e7f0ff0c35fa69c7426866d1bbf503ef158f5143e1ed249478d92b5e94cd33e5,36,PC blend
+16_Frame_Brace_04.stl,#136422,01 - Frame and feet,4572,No error,1,54170.71,0,1.6366949466828373e-06,7c22be77d00d86f53f403063cd6ca8d312c3e65d27d5ff4ed84d26b94c8a355b,36,PC blend
+17_Gantry_Primary_Left.stl,#194821,05 - Gantry,12786,No error,1,83522.29,0,4.0058302460010964e-05,2c3a2d407470ec82a3bfb44e37496d11227467dfab7d130eb7806731dbcab568,48,PC blend
+18_Gantry_Clamp_Left.stl,#194826,05 - Gantry,3218,No error,1,25251.79,0,4.359749993909645e-06,6b8062e51d02b6206b04c732dbd90d3188efe53a7de571ced08db01de8c5647a,55,PC blend
+19_Gantry_Primary_Right.stl,#194836,05 - Gantry,12690,No error,1,83225.43,0,3.9647572997125735e-05,50c44247459c1ec01a969a1fdafcf0b75b678c536fc2f74d709e1a4fa90f32b2,48,PC blend
+20_Gantry_Clamp_Right.stl,#194841,05 - Gantry,3218,No error,1,25251.79,0,4.359749993909645e-06,da2fd2cb5fe8e21dac58e53cf6d1c9125e2d8a857416ae6cc8f3d6e2f65e8110,55,PC blend
+21_Gantry_Cable_Frame_Tie.stl,#136427,01 - Frame and feet,1032,No error,1,3448.95,0,2.2737367544323206e-13,821e8718361d96cdb8837ea165ce4e545eb94da31872aa2fc6b4cbaf0274654a,36,PC blend
+22_Y_stop_18mm_Rear_left.stl,#194831,07 - Rear Y stops,392,No error,1,1458.26,0,0.0179443359375,b73cb300de8fc9af0dab2c562c248165ba4801c0140bb4eea026a168b7ae2770,44,PC blend
+23_Y_stop_18mm_Rear_right.stl,#194846,07 - Rear Y stops,392,No error,1,1458.26,0,0.0179443359375,6f7e53bec9cb701d69a6710918994ebbe6230777e72e0ecdd4fc21c77d827bff,44,PC blend
+26_Front_carriage_probe_guide.stl,#877718,08 - X carriage and probe,17012,No error,1,49825.05,0,2.44140734650955e-06,239007807cbf3d6c05ec7ec8b82f24e72cb666a30cfa5b63c53c60cbb5a14244,56,PC blend
+27_CoreXY_rear_bearing_and_belt_cap.stl,#877713,08 - X carriage and probe,6356,No error,1,31216.9,0,1.4210854715202004e-14,1fbebb292de9909e6ba7579c23ee24922fd1dc6aa7584803c47a1c37dd160bdf,81,PC blend
+28_Z_Shaft_Retainer_Front_Left_Lower.stl,#1019448,02 - Z motors and guides,904,No error,1,2732.48,0,2.8421709430404007e-13,0b5baff21faf2afc852f2de1ce85ed3375f9db0bb99bd02af9224ef08c0c3bca,20,PC blend
+29_Z_Shaft_Retainer_Front_Left_Upper.stl,#1019453,02 - Z motors and guides,904,No error,1,2732.48,0,2.8421709430404007e-13,0c54d86ad9226893338e701f596b14793022e3c8516720604e602687af0a8772,30,PC blend
+30_Z_Shaft_Retainer_Rear_Left_Lower.stl,#1019458,02 - Z motors and guides,904,No error,1,2732.48,0,2.8421709430404007e-13,4d9feaa494f8a872fcfc9bc2acc1f6982669930bfe198d52a5502d1e5b28746b,20,PC blend
+31_Z_Shaft_Retainer_Rear_Left_Upper.stl,#1019463,02 - Z motors and guides,904,No error,1,2732.48,0,2.8421709430404007e-13,3326e7fa249b273330ed57a4de3c30bf2815b43ef94ddc2ecd98ff2df263490d,30,PC blend
+32_Z_Shaft_Retainer_Front_Right_Lower.stl,#1019473,02 - Z motors and guides,904,No error,1,2732.48,0,2.8421709430404007e-13,7cfa1561b779683e70b823e55954176006c565d73ff769361aba63d7b7c7f869,20,PC blend
+33_Z_Shaft_Retainer_Front_Right_Upper.stl,#1019478,02 - Z motors and guides,904,No error,1,2732.48,0,7.62939453125e-06,9b5577773e1a1260bc6a81aca8386ebf39714622cc99c29197b7acfdcb4ba544,30,PC blend
+34_Z_Shaft_Retainer_Rear_Right_Lower.stl,#1019483,02 - Z motors and guides,904,No error,1,2732.48,0,2.8421709430404007e-13,6b818d968d743b1b3fea96272fabb66aac240ab138e1ea46b1d8622619783366,20,PC blend
+35_Z_Shaft_Retainer_Rear_Right_Upper.stl,#1019488,02 - Z motors and guides,904,No error,1,2732.48,0,3.814697265625e-06,0a4452f8a371a87ef6f05993a2417df09d9ce3d9579c48c978ad2b6031805ac1,30,PC blend
+36_Z_linear_bearing_clamp_Front_Left.stl,#1019498,03 - Bed platform,3124,No error,1,98257.32,0,2.842170943040401e-14,6fb04021199d97c6a11fef403a4b96b03fc2130f3d000fa4f8f3963e336878d1,23,PC blend
+37_Z_linear_bearing_clamp_Rear_Right.stl,#1019518,03 - Bed platform,3124,No error,1,98257.32,0,2.842170943040401e-14,bc36d0e428bd729070963c9b446ea6070823d7f92a235db8414b816c326afd9c,23,PC blend
+38_Z_linear_bearing_clamp_Front_Right.stl,#1019513,03 - Bed platform,3124,No error,1,98257.32,0,2.842170943040401e-14,556892e31866b81249d7a4788ec843d53617a3ff8e8ce1a437039ab2f31855b7,23,PC blend
+39_Z_linear_bearing_clamp_Rear_Left.stl,#1019503,03 - Bed platform,3124,No error,1,98257.32,0,2.842170943040401e-14,73b2c027d7abb69480d1e51a995e8203c647ca1d5edf9b17ce72f020b083e2ec,23,PC blend
+40_Z_Motor_Mount_Left.stl,#1019468,02 - Z motors and guides,5148,No error,1,28815.36,0,8.011053456158379e-07,aa82d03276b0d1b00a5559ecdc5a6ff90ae98d6247eb12e3f1f3e42d58e92cdf,17,PC blend
+41_Z_Motor_Mount_Right.stl,#1019493,02 - Z motors and guides,5148,No error,1,28815.36,0,8.01102823189126e-07,bb7276b5dcf649161c8c17294a0a20998511a2b2638f6144c7bf7dcd705691cf,17,PC blend
+42_Z_spring_nut_arm_Left.stl,#1019508,03 - Bed platform,2308,No error,1,67140.05,0,2.842170943040401e-14,407457e4d7e84d3d57d11a926cd936c60830b736e4c19fa6bbb93d995509de05,25,PC blend
+43_Z_spring_nut_arm_Right.stl,#1019523,03 - Bed platform,2308,No error,1,67140.05,0,2.842170943040401e-14,819c0cd86be32f930b33b5087b7efa0ef5ceaef66d657b022244c0d544fc8186,25,PC blend
+44_MK8_front_dual_ducts.stl,#877623,09 - MK8 hotend and cooling,34802,No error,1,28103.12,0,2.145766131889104e-06,b51e85ad9dd744069d4f17e6aeb3101a2473178517c44c8761e6395c857c00c0,62,PC blend
+45_MK8_rear_14mm_pitch.stl,#877628,09 - MK8 hotend and cooling,16452,No error,1,9703.14,0,5.689670956599002e-12,4f5b2686488b5e051cf365e54972a1dd051459477f45e86a36987d4f663368ac,63,PC blend
+46_blower_housing_front.stl,#877468,09 - MK8 hotend and cooling,24068,No error,1,19819.77,0,0.0003530951901922208,8e173f1935dd676415936fb3478dcbe5e6e61aef7ad080be80374eefdc1d5cd4,75,PC blend
+47_blower_housing_rear.stl,#877493,09 - MK8 hotend and cooling,19702,No error,1,13865.42,0,0.0003528951901898836,9c7e508058e6253b37e0683ed5fbd070fd0506684e808cacdad260f5e29ee42b,75,PC blend
+48_hotend_fan_mount.stl,#877488,09 - MK8 hotend and cooling,13036,No error,1,9791.84,0,0.0052160154970124495,c248f5d17e34bc11b1896d04a7567fdce9af6f27fddf3b9970dc37a63dd8f967,76,PC blend
+49_extruder_body.stl,#877463,10 - Clockwork extruder,28038,No error,1,27213.26,0,0.00024326068040636528,7adde5bfb77abd917ee4c968b2cd9465665ea4ec238bd4624cc280a7b7a6aa7c,67,PC blend
+50_extruder_motor_plate.stl,#877458,10 - Clockwork extruder,9182,No error,1,11460.81,0,9.398755594247632e-06,bb3954619360cee11b5fede143581930e17cee8ea80bfbfc2ea289e556282635,68,PC blend
+51_guidler.stl,#877378,10 - Clockwork extruder,24376,No error,1,6320.98,0,0.00039019233281578636,973e0d55c8748b636e92464ce587334d4914abb6fd6211724e8848dec50448b1,69,PC blend
+52_latch.stl,#877408,10 - Clockwork extruder,4808,No error,1,3290.42,0,0.0015003506571673597,e710235dcf43e59af66f510bf1c0b01f0eb5b39843896b6890dde6fac50b9151,72,PC blend
+53_latch_shuttle.stl,#877373,10 - Clockwork extruder,2696,No error,1,1834.66,0,0.0011286132750001343,99f015ddd3108897ac4d3b68c8dca001ede3fa1dfb5a9bd412028c3a80f602ca,70,PC blend
+64_Flush_608_guide_Left.stl,#1019613,02 - Z motors and guides,1260,No error,1,11331.18,0,1.5063505998114124e-12,f51b994113b8dc2eeb519e9753b5bf3258dcdeca2a66ff6742340d5bc05bf01b,30,PC blend
+65_Flush_608_guide_Right.stl,#1019728,02 - Z motors and guides,1260,No error,1,11331.18,0,1.5063505998114124e-12,4fcc86ad493b52a9bbaf428c92b9b4fc29622b7b7a99f06104d3559baaf2a77b,30,PC blend
+66_Adjustable_3D_Touch_slide.stl,#877858,08 - X carriage and probe,4604,No error,1,2686.31,0,6.103515659106051e-06,c4f7bbf15623d9f19b20dda1f0690facbe0210296d15ed71236170795093ab02,58,PC blend
+69_CoreXY_tension_slide_Left.stl,#137847,04 - CoreXY towers and clamps,840,No error,1,2355.12,0,1.2505552149377763e-12,bb36d874ed7a20d81386285b309b0bb1831ddfbd4c6f0bdf1d7c1a4e51b75072,45,PC blend
+70_CoreXY_tension_slide_Right.stl,#137862,04 - CoreXY towers and clamps,840,No error,1,2355.12,0,1.2505552149377763e-12,b0481251212580d295eb460b0d053f145cda9ddecc43e2652c60b41530a9106e,45,PC blend

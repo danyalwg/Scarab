@@ -1,0 +1,66 @@
+﻿Category,Description,Qty,Notes
+Fasteners (M5),M5 × 35 button head (BHCS),6,Moving idlers (2 spare)
+,M5 × 25 button head (BHCS),6,Front idlers (2 spare)
+,M5 × 12 button head (BHCS),118,"Frame, guides and bed arms (11 spare)"
+,M5 × 10 button head (BHCS),87,"Angles, guides and mounts (8 spare)"
+,"M5 hex nut, 8 mm across flats",10,"Idler axle nuts, 4 mm high (2 spare)"
+,"M5 hammer T-nut, 2020 slot 6",205,Quarter-turn type for 6 mm slots (19 spare)
+,M5 plain flat washer,153,Frame and cast angles (14 spare)
+Fasteners (M3),"M3 × 40 socket cap (SHCS), full thread",5,0.5 mm pitch for probe and MK8 (2 spare)
+,M3 × 20 socket cap (SHCS),17,Full thread for adjusters (2 spare)
+,M3 × 16 socket cap (SHCS),29,"Rod clamps, carriage and toolhead (3 spare)"
+,M3 × 8 socket cap (SHCS),5,Probe and extruder motor plate (2 spare)
+,M3 × 30 button head (BHCS),15,Z clamps and toolhead (2 spare)
+,M3 × 12 button head (BHCS),33,"Bed, flanges, motors and head (3 spare)"
+,"M3 hex nut, 5.5 mm across flats",29,"Plain nuts, 2.4 mm high (3 spare)"
+,"M3 locknut, 5.5 mm across flats",10,"Z bearing clamps, 4 mm high (2 spare)"
+,"M3 hammer T-nut, 2020 slot 6",6,Bed rails only (2 spare)
+,M3 plain flat washer,6,X shaft locks (2 spare)
+,"M3 heat-set insert, Ø4.5 × 4 mm",30,One size throughout (3 spare)
+Fasteners (M2),M2 × 8 socket cap (SHCS),6,X and Y limit switches (2 spare)
+Kit spares,Spare GT2 pulley grub screws,2,Match the pulley supplied
+,Spare coupling clamp screws,2,Match the coupling supplied
+,BMG fastener spare set,1,"Hob lock, pinion lock, screw and spring"
+Motion,"GT2 drive pulley, 20T, 5 mm bore",2,"6 mm belt, two locks per pulley"
+,"GT2 toothed idler, 20T, 5 mm bore",6,"6 mm belt, 8.5 mm inner stack"
+,"GT2 smooth idler, 5 mm bore",2,"6 mm belt, 8.5 mm inner stack"
+,"GT2 open belt, 6 mm wide, 5 m roll",1,Cut two 2.5 m lengths
+,"LM8UU bearing, 8 × 15 × 24 mm",5,"Three for X, two for Y"
+,"LM8LUU bearing, 8 × 15 × 45 mm",4,Four Z guides
+,"608-2Z bearing, 8 × 22 × 7 mm",2,Upper lead screw guides
+,"Smooth shaft, Ø8 h6 × 400 mm",8,"Hardened and ground, 2 X, 2 Y, 4 Z"
+,"Tr8×8 lead screw, 400 mm, right hand",2,"Four starts, 8 mm lead, unmachined"
+,Tr8×8 brass anti-backlash nut and spring set,2,"Ø22 flange, four holes on Ø16 circle"
+,"Flexible clamp coupling, 5 to 8 mm",2,Ø19 × 25 mm with open centre
+,"Solid bearing steel ball, Ø6 mm",4,Two fitted and two spare
+Motors,"NEMA 17 XY motor, 1.8°",2,"42 × 40 mm, Ø5 × 20 mm D shaft"
+,"NEMA 17 Z motor, 1.8°",2,Check axial load rating and shaft end
+,"NEMA 17 Clockwork 1 direct drive, 1.8°",1,"20 mm body, Ø5 × 20 mm shaft"
+Toolhead,"Clockwork 1 BMG dual-drive kit, 1.75 mm",1,Check kit contents before ordering
+,Ender 3 red MK8 hotend kit,1,53 mm from red top to nozzle tip
+,"PTFE tube, 4 mm OD, 2 mm ID, 150 mm",1,Short internal liner only
+,4010 axial fan,1,Heatsink cooling
+,4020 centrifugal blower,1,Split cover for part cooling
+,3D Touch Pro probe,1,Check ear spacing and pin travel
+,D2F-01 pin plunger switch,2,No lever. One each for X and Y.
+Frame,"2020 aluminium extrusion, slot 6, 2 m",3,"Frame stock, M5 core"
+,"2020 aluminium extrusion, slot 6, 1 m",1,Bed frame stock
+,"2020 cast corner, 20 × 20 × 17 mm",30,"24 frame, 4 bed, 2 spare"
+,"Adhesive rubber foot, 25 × 25 × 5 mm",6,Four fitted and two spare
+Build plate,"CR-10 heated bed, 310 × 310 × 3 mm",1,Insulated holes on a 240 mm square
+,"PEEK bed spacer, Ø10 × 4 mm, 3.4 mm bore",6,Four fitted and two spare
+,"Magnetic base, 310 × 310 × 2 mm",1,High-temperature adhesive backing
+,"PEI spring steel sheet, 310 × 310 mm",1,0.5 mm nominal total thickness
+Materials,"Heat-resistant PC blend, 1.75 mm, 1 kg spool",4,Estimate. Slice all 56 parts first.
+,Bearing lubricant and lead screw grease,1,One 10 ml tube of each
+,Water-washable PVA glue stick,1,Only for compatible PEI coatings
+Tools,M2 × 0.4 bottoming tap and holder,1,Switch mounts on 07 and 17
+,"M3 × 0.5 tap, holder and 2.5 mm gauge",1,Z nut arms
+,Temperature-controlled iron with M3 tip,1,Heat-set inserts
+,"Temporary GT2 belt clamps, 6 mm",2,Remove before testing motion
+,Assembly tool set,1,"Hex keys, spanners and cutting tools"
+,Inspection tool set,1,Measuring and load test equipment
+,"Bed supports, clamps and independent catches",1,Support both sides independently
+,Freestanding spool holder and guide,1,"Overhead guide, 1 kg spool"
+Services,Extrusion cutting and deburring,1,16 cuts if buying raw stock
+,Filament drying and enclosed printing,1,Use your own equipment or a service
