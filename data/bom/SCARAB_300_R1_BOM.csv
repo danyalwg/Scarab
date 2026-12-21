@@ -1,65 +1,65 @@
-﻿Category,Description,Qty,Notes
-Fasteners (M5),M5 × 35 button head (BHCS),6,Moving idlers (2 spare)
-,M5 × 25 button head (BHCS),6,Front idlers (2 spare)
-,M5 × 12 button head (BHCS),123,"Frame, guides, bed arms and Z mount side flanges (12 spare)"
-,M5 × 10 button head (BHCS),87,"Angles, guides and mounts (8 spare)"
-,"M5 hex nut, 8 mm across flats",10,"Idler axle nuts, 4 mm high (2 spare)"
-,"M5 hammer T-nut, 2020 slot 6",209,Quarter-turn type for 6 mm slots (19 spare)
-,M5 plain flat washer,158,"Frame, cast angles and Z mount side flanges (15 spare)"
-Fasteners (M3),"M3 × 40 socket cap (SHCS), full thread",5,0.5 mm pitch for probe and MK8 (2 spare)
-,M3 × 20 socket cap (SHCS),17,Full thread for adjusters (2 spare)
-,M3 × 16 socket cap (SHCS),29,"Rod clamps, carriage and toolhead (3 spare)"
-,M3 × 8 socket cap (SHCS),5,Probe and extruder motor plate (2 spare)
-,M3 × 30 button head (BHCS),15,Z clamps and toolhead (2 spare)
-,M3 × 12 button head (BHCS),33,"Bed, flanges, motors and head (3 spare)"
-,"M3 hex nut, 5.5 mm across flats",29,"Plain nuts, 2.4 mm high (3 spare)"
-,"M3 locknut, 5.5 mm across flats",10,"Z bearing clamps, 4 mm high (2 spare)"
-,"M3 hammer T-nut, 2020 slot 6",6,Bed rails only (2 spare)
-,M3 plain flat washer,6,X shaft locks (2 spare)
-,"M3 heat-set insert, Ø4.5 × 4 mm",30,One size throughout (3 spare)
-Fasteners (M2),M2 × 8 socket cap (SHCS),6,X and Y limit switches (2 spare)
-Kit spares,Spare GT2 pulley grub screws,2,Match the pulley supplied
-,Spare rigid coupling grub screws,2,Match the rigid coupling supplied
-,BMG fastener spare set,1,"Hob lock, pinion lock, screw and spring"
-Motion,"GT2 drive pulley, 20T, 5 mm bore",2,"6 mm belt, two locks per pulley"
-,"GT2 toothed idler, 20T, 5 mm bore",6,"6 mm belt, 8.5 mm inner stack"
-,"GT2 smooth idler, 5 mm bore",2,"6 mm belt, 8.5 mm inner stack"
-,"GT2 open belt, 6 mm wide, 5 m roll",1,Cut two 2.5 m lengths
-,"LM8UU bearing, 8 × 15 × 24 mm",5,"Three for X, two for Y"
-,"LM8LUU bearing, 8 × 15 × 45 mm",4,Four Z guides
-,"608-2Z bearing, 8 × 22 × 7 mm",2,Upper lead screw guides
-,"Smooth shaft, Ø8 h6 × 400 mm",8,"Hardened and ground, 2 X, 2 Y, 4 Z"
-,"Tr8×8 lead screw, 400 mm, right hand",2,"Four starts, 8 mm lead, unmachined"
-,Tr8×8 brass anti-backlash nut and spring set,2,"Ø22 flange, four holes on Ø16 circle"
-,"Rigid shaft coupling, 5 to 8 mm",2,"D14 x L25, supplied grub screws"
-Motors,"NEMA 17 XY motor, 1.8°",2,"42 × 40 mm, Ø5 × 20 mm D shaft"
-,"NEMA 17 Z motor, 1.8°",2,Check axial load rating and shaft end
-,"NEMA 17 Clockwork 1 direct drive, 1.8°",1,"20 mm body, Ø5 × 20 mm shaft"
-Toolhead,"Clockwork 1 BMG dual-drive kit, 1.75 mm",1,Check kit contents before ordering
-,Ender 3 red MK8 hotend kit,1,53 mm from red top to nozzle tip
-,"PTFE tube, 4 mm OD, 2 mm ID, 150 mm",1,Short internal liner only
-,4010 axial fan,1,Heatsink cooling
-,4020 centrifugal blower,1,Split cover for part cooling
-,3D Touch Pro probe,1,Check ear spacing and pin travel
-,D2F-01 pin plunger switch,2,No lever. One each for X and Y.
-Frame,"2020 aluminium extrusion, slot 6, 2 m",3,"Frame stock, M5 core"
-,"2020 aluminium extrusion, slot 6, 1 m",1,Bed frame stock
-,"2020 cast corner, 20 × 20 × 17 mm",30,"24 frame, 4 bed, 2 spare"
-,"Adhesive rubber foot, 25 × 25 × 5 mm",6,Four fitted and two spare
-Build plate,"CR-10 heated bed, 310 × 310 × 3 mm",1,Insulated holes on a 240 mm square
-,"PEEK bed spacer, Ø10 × 4 mm, 3.4 mm bore",6,Four fitted and two spare
-,"Magnetic base, 310 × 310 × 2 mm",1,High-temperature adhesive backing
-,"PEI spring steel sheet, 310 × 310 mm",1,0.5 mm nominal total thickness
-Materials,"Heat-resistant PC blend, 1.75 mm, 1 kg spool",4,Estimate. Slice all 56 parts first.
-,Bearing lubricant and lead screw grease,1,One 10 ml tube of each
-,Water-washable PVA glue stick,1,Only for compatible PEI coatings
-Tools,M2 × 0.4 bottoming tap and holder,1,Switch mounts on 07 and 17
-,"M3 × 0.5 tap, holder and 2.5 mm gauge",1,Z nut arms
-,Temperature-controlled iron with M3 tip,1,Heat-set inserts
-,"Temporary GT2 belt clamps, 6 mm",2,Remove before testing motion
-,Assembly tool set,1,"Hex keys, spanners and cutting tools"
-,Inspection tool set,1,Measuring and load test equipment
-,"Bed supports, clamps and independent catches",1,Support both sides independently
-,Freestanding spool holder and guide,1,"Overhead guide, 1 kg spool"
-Services,Extrusion cutting and deburring,1,16 cuts if buying raw stock
-,Filament drying and enclosed printing,1,Use your own equipment or a service
+﻿Category,Description,Qty,Notes,,,,
+Fasteners (M5),M5 × 35 button head (BHCS),6,Moving idlers (2 spare),,,,
+,M5 × 25 button head (BHCS),6,Front idlers (2 spare),,,,
+,M5 × 12 button head (BHCS),87,"Frame, guides, bed arms and Z mount side flanges (8 spare)",,,,
+,M5 × 10 button head (BHCS),87,"Angles, guides and mounts (8 spare)",,,,
+,"M5 hex nut, 8 mm across flats",10,"Idler axle nuts, 4 mm high (2 spare)",,,,
+,"M5 hammer T-nut, 2020 slot 6",174,Quarter-turn type for 6 mm slots (16 spare),,,,
+,M5 plain flat washer,119,"Frame, cast angles and Z mount side flanges (12 spare)",,,,
+Fasteners (M3),"M3 × 40 socket cap (SHCS), full thread",5,0.5 mm pitch for probe and MK8 (2 spare),,,,
+,M3 × 20 socket cap (SHCS),17,Full thread for adjusters (2 spare),,,,
+,M3 × 16 socket cap (SHCS),29,"Rod clamps, carriage and toolhead (3 spare)",,,,
+,M3 × 8 socket cap (SHCS),5,Probe and extruder motor plate (2 spare),,,,
+,M3 × 30 button head (BHCS),15,Z clamps and toolhead (2 spare),,,,
+,M3 × 12 button head (BHCS),33,"Bed, flanges, motors and head (3 spare)",,,,
+,"M3 hex nut, 5.5 mm across flats",29,"Plain nuts, 2.4 mm high (3 spare)",,,,
+,"M3 locknut, 5.5 mm across flats",10,"Z bearing clamps, 4 mm high (2 spare)",,,,
+,"M3 hammer T-nut, 2020 slot 6",6,Bed rails only (2 spare),,,,
+,M3 plain flat washer,6,X shaft locks (2 spare),,,,
+,"M3 heat-set insert, Ø4.5 × 4 mm",30,One size throughout (3 spare),,,,
+Fasteners (M2),M2 × 8 socket cap (SHCS),6,X and Y limit switches (2 spare),,,,
+Kit spares,Spare GT2 pulley grub screws,2,"In addition to the four supplied with the drive pulleys. Match actual thread, length and socket.",,,,
+,Spare rigid coupling grub screws,2,"Two spares beyond the supplied coupling hardware. Match actual thread, length, tip and key size.",,,,
+,BMG fastener spare set,1,"One matching pinion lock, hob lock and thumb screw with spring in addition to the Clockwork kit. Buy loose to match the actual kit.",,,,
+Motion,"GT2 drive pulley, 20T, 5 mm bore",2,"For 6 mm GT2 belt. 2 fitted. Ø15 locking hub × 7.8, two supplied grub screws per pulley. Verify shaft flats, locking access and measured belt plane.",,,,
+,"GT2 toothed idler, 20T, 5 mm bore",6,"For 6 mm GT2 belt. 4 front and 2 moving tooth-side idlers at X ±239, gantry Y minus 2. 8.5 inner stack, 6.5 barrel, Ø16 max flange. Confirm pitch and stack with actual belt. Test against the two Ø7 printed lands. Only the inner rings should touch.",,,,
+,"GT2 smooth idler, 5 mm bore",2,"For 6 mm GT2 belt. 2 moving back-side idlers X ±226, gantry Y plus 11. 8.5 inner stack, Ø12 × 6.5 barrel, Ø16 max flange. Test against the two Ø7 printed lands. Only the inner rings should touch.",,,,
+,"GT2 open belt, 6 mm wide, 5 m roll",1,"5 m roll, 2 mm pitch. Cut two 2000 mm blanks. Mark 1942 mm each (971 pitches). Dry-fit to both stops before trimming. Adjust each drive independently.",,,,
+,"LM8UU bearing, 8 × 15 × 24 mm",5,X carriage uses two upper and one lower. Y uses one per side.,,,,
+,"LM8LUU bearing, 8 × 15 × 45 mm",4,Only for the four Z guide clamps.,,,,
+,"608-2Z bearing, 8 × 22 × 7 mm",2,Upper radial guide only. 8 × 22 × 7 shielded. Check unforced fit on both T8 screws. Retain outer ring in printed seat. No axial lock.,,,,
+,"Smooth shaft, Ø8 h6 × 400 mm",8,"Hardened and ground. 2 X, 2 Y, 4 Z. Square deburred ends. Match lengths within 0.1 mm. Use 400 mm stock without cutting. Z frame gap 401 mm.",,,,
+,"Tr8×8 lead screw, 400 mm, right hand",2,"Unmachined Ø8, pitch 2 mm, lead 8 mm. One full turn must advance the matching spring nut set by 8. If supplied with plain nuts, set those aside. Check straightness and a flat solid lower end.",,,,
+,Tr8×8 brass anti-backlash nut and spring set,2,"Two complete sets. Each uses a Ø22 × 4 flange, four Ø3.5 holes on Ø16 circle, Ø10.3 body and Ø14 keyed follower. Check installed spring OD near 12.86 against Ø13.3 passage and all four M3 screws. Match lead and starts.",,,,
+,"Rigid shaft coupling, 5 to 8 mm",2,"D14 x L25 mm aluminium rigid coupling with supplied grub screws. Model has nominal M4 fixing envelopes. Verify actual fixing and 10 mm motor / 9 mm lead screw grip. Coupling Z23-48, screw Z39-439. Shafts remain 6 mm apart. Supplier retention and motor axial load capacity must support the bed.",,,,
+Motors,"NEMA 17 XY motor, 1.8°",2,"42 × 40, Ø5 × 20 D shaft, 31 square holes, M3 depth at least 5 mm. Target ≥0.32 Nm. Fit recessed frame screws first. Check connector clearance.",,,,
+,"NEMA 17 Z motor, 1.8°",2,"42 × 40, ≥0.32 Nm, round Ø5 × 20, Ø22 × 2 pilot, 31 square M3 holes with ≥5.5 usable thread. Independent Z drives. Require verified axial capacity and acceptable shaft end play under worst measured side load.",,,,
+,"NEMA 17 Clockwork 1 direct drive, 1.8°",1,"One motor only. Default 20 mm body as in STEP. Open back evaluated for up to 40 mm with 42 square case. Ø5 x 20 shaft, 31 square M3, 22 pilot, 1.8 degree. Check usable M3 depth over 4.6 mm. Check pinion and lead exit.",,,,
+Toolhead,"Clockwork 1 BMG dual-drive kit, 1.75 mm",1,"Require a matched 50T assembly with Ø5 × 28 shaft and drive hob, 17T pinion for Ø5 shaft, both grub screws, 2 MR85 bearings, idler hob, Ø3 × 20 pin, 2 K3×5×7 needles, M3 thumb tensioner and spring. Confirm actual kit contents before ordering. Kit fasteners supplied with drive. Confirm spare grub screws with vendor.",,,,
+,Ender 3 red MK8 hotend kit,1,"Target 53 from red top to tip, hole axis 4 below top, 14 centres, Ø3.2 through 12 grip. Check liner, block, sock and nozzle against ducts.",,,,
+,"PTFE tube, 4 mm OD, 2 mm ID, 150 mm",1,Internal only. Both cartridge halves have a Ø4.25 nominal passage for 4 OD. Trim the actual liner and short guides during dry assembly. Do not use the visible span as the cut length.,,,,
+,4010 axial fan,1,"32 mm hole pitch, 10 mm body. Check heatsink airflow direction.",,,,
+,4020 centrifugal blower,1,Split-cover 4020 for Afterburner. Dry-fit rotor and check free rotation in 46/47.,,,,
+,3D Touch Pro probe,1,"One required. Approximate 26.2 × 11.53 ears, 2 thick, 18 pitch assumed. Confirm mounting and test the powered trigger before homing. Check M3 socket heads clear the neck when preloaded through both ears. See step 59.",,,,
+,D2F-01 pin plunger switch,2,Pin plunger without lever. 6.5 fixing pitch. Verify trip before hard stop and return clearance.,,,,
+Frame,"2020 aluminium extrusion, slot 6, 2 m",3,Eight 440 mm pieces for the four posts and four side rails. Four 460 mm front and rear rails. Roof tops sit 1 mm above the post ends. Cut four 440s from one bar and two 460s plus two 440s from each remaining bar. Allow for kerf.,,,,
+,"2020 aluminium extrusion, slot 6, 1 m",1,Cut two 260 front and rear rails and two 220 side rails. 28 spare after four 3 mm cuts. Top M3 nuts go in the 260 rails.,,,,
+,"2020 cast corner, 20 × 20 × 17 mm",30,"24 inside frame, three per corner, plus four in moving square. Flat backs, 4 mm legs, slots 11–14 from corner. Central key access required. Test a sample. Includes two spares.",,,,
+,"Rubber foot, Ø20/17 × 10 mm, recessed M5",6,"One per plinth. Confirm a 5.5 mm bore, 10.7 mm head pocket and 4 mm rubber under the screw head. Use an M5 × 12 and captive hammer nut without washer. Includes two spares.",,,,
+Build plate,"CR-10 heated bed, 310 × 310 × 3 mm",1,"Plain Ø4.2 holes on 240 × 240. Require electrically isolated mounting lands and underside, rear edge cable exit within 25 overhang. No change to heater. Reject foam and protrusions over rails. Hole centres 35 mm from each adjacent edge.",,,,
+,"PEEK bed spacer, Ø10 × 4 mm, 3.4 mm bore",6,"Four fitted, two spare. Flat, equal height, heat-rated for the actual bed. Verify insulated lands and 5 mm penetration below slot face. No springs. Includes two spares.",,,,
+,"Magnetic base, 310 × 310 × 2 mm",1,"310 × 310 finished. Wham Bam XTR 355 × 355 or equal stock trimmed before bonding. Punch four Ø10 holes at 35 and 275 from edges, in magnet only.",,,,
+,"PEI spring steel sheet, 310 × 310 mm",1,"0.5 total nominal. No protruding clips. Verify flatness, coating, magnet compatibility and final thickness before calibration.",,,,
+Materials,"ABS, 1.75 mm, 1 kg spool",1,"56 prints, about 910 g ABS at 1.04 g/cm³ including supports and brims. Allow for purging, hinge offcut and retries. Use three walls on 36–43 and two elsewhere.",,,,
+,Bearing lubricant and lead screw grease,1,"One 10 ml tube each, compatible with selected bearings and brass nuts.",,,,
+,Water-washable PVA glue stick,1,Only if approved for the actual PEI coating and filament.,,,,
+Tools,M2 × 0.4 bottoming tap and holder,1,Tap two M2 pilots on 07 and two on 17 before fitting the switches. Stop short of the rod bores.,,,,
+,"M3 × 0.5 tap, holder and 2.5 mm gauge",1,Check printed pilots. Tap four holes per T8 arm. Use a scrap trial before touching either arm.,,,,
+,Temperature-controlled iron with M3 tip,1,"M3 tip, stable stand and tweezers. Test the insert on scrap printed from the structural spool.",,,,
+,"Temporary GT2 belt clamps, 6 mm",2,Optional extra hands for loose belt tails during routing. Secure one end at a time. Remove temporary clamps before tensioning or moving the beam.,,,,
+,Assembly tool set,1,"Straight metric hex keys 1.5–4 mm including long 2.5 and 3 mm, 5.5 and 8 AF spanners, torque driver, cutters, deburring tool, PTFE cutter, Ø10 punch for loose magnet. Check pulley and rigid coupling tools against supplied drives. Include a slim ball-ended 2.5 mm hex key for the upper cartridge screws on sheet 64B.",,,,
+,Inspection tool set,1,"Calipers, 600 mm rule, tape for diagonals, square, feelers, dial indicator and mount, calibrated force gauge with independent support for retention test.",,,,
+,"Bed supports, clamps and independent catches",1,One set. Support both sides of the moving frame independent of the screws. Include clamps for the upper rails.,,,,
+,Freestanding spool holder and guide,1,Overhead free-running 1 kg stand with smooth guide. Direct free filament from above.,,,,
+Services,Extrusion cutting and deburring,1,16 cuts in total. No taps or access drilling in the bed rails. Buy finished lengths instead of raw stock and cutting service if preferred.,,,,
+,Filament drying and enclosed printing,1,"Use a printer or print service rated for the chosen ABS. Confirm required bed temperature, enclosure and drying with the supplier.",,,,

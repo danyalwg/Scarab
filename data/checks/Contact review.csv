@@ -1,77 +1,73 @@
 ﻿STEP A,Part A,STEP B,Part B,Signed common volume mm³,Fit check,Basis
-#138442,Upright 1 - 441 mm,#138622,01 Foot Front Left - Scarab,0.006732,"Small surface overlap. Check for burrs, print shrinkage and free seating.",Unchanged joint
-#138452,Upright 3 - 441 mm,#138662,02 Foot Front Right - Scarab,0.008251,"Small surface overlap. Check for burrs, print shrinkage and free seating.",Unchanged joint
-#138462,Crossmember X - 460 mm,#138622,01 Foot Front Left - Scarab,0.004483,"Small surface overlap. Check for burrs, print shrinkage and free seating.",Unchanged joint
-#138462,Crossmember X - 460 mm,#138662,02 Foot Front Right - Scarab,0.005495,"Small surface overlap. Check for burrs, print shrinkage and free seating.",Unchanged joint
-#137367,M5 hammer nut slot 6,#138457,Upright 4 - 441 mm,0.002146,"Small surface overlap. Check for burrs, print shrinkage and free seating.",Unchanged joint
-#137372,M5 hammer nut slot 6,#138492,Crossmember X - 460 mm,0.002146,"Small surface overlap. Check for burrs, print shrinkage and free seating.",Unchanged joint
-#877858,49 extruder body - unified M3,#877608,stift 3 x 20 (1),0.005415,"Small surface overlap. Check for burrs, print shrinkage and free seating.",Unchanged joint
-#877378,M3 heat set 4.5 OD x 4,#877678,M3 Thumb Screw (1),1.051846,Thread envelope in insert. Check engagement by hand.,Unchanged joint
-#877378,M3 heat set 4.5 OD x 4,#877838,53 latch shuttle - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877383,M3 heat set 4.5 OD x 4,#877853,50 extruder motor plate - unified M3,4.938646,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877388,M3 heat set 4.5 OD x 4,#877853,50 extruder motor plate - unified M3,4.938646,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877393,M3 heat set 4.5 OD x 4,#877858,49 extruder body - unified M3,4.938646,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877398,M3 heat set 4.5 OD x 4,#877858,49 extruder body - unified M3,4.938646,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877403,M3 heat set 4.5 OD x 4,#877858,49 extruder body - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877408,M3 heat set 4.5 OD x 4,#877858,49 extruder body - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877498,M3 x 30 button,#877808,NEMA17 Short,4.556306,Motor tapped hole. Check 4.6 engagement and clearance to bottom.,Unchanged joint
-#877503,M3 x 30 button,#877808,NEMA17 Short,4.556306,Motor tapped hole. Check 4.6 engagement and clearance to bottom.,Unchanged joint
-#877203,M3 x 12 button,#877373,M3 heat set 4.5 OD x 4,0.006457,Thread envelope in insert. Check engagement by hand.,Unchanged joint
-#877208,M3 x 12 button,#877368,M3 heat set 4.5 OD x 4,0.006457,Thread envelope in insert. Check engagement by hand.,Unchanged joint
-#877893,26 Front carriage with probe slide guide - unified M3,#877413,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877893,26 Front carriage with probe slide guide - unified M3,#877418,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877893,26 Front carriage with probe slide guide - unified M3,#877423,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877893,26 Front carriage with probe slide guide - unified M3,#877428,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877893,26 Front carriage with probe slide guide - unified M3,#877433,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877893,26 Front carriage with probe slide guide - unified M3,#877438,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877893,26 Front carriage with probe slide guide - unified M3,#877443,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877893,26 Front carriage with probe slide guide - unified M3,#877448,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877223,M3 x 12 button,#877388,M3 heat set 4.5 OD x 4,0.054135,Thread envelope in insert. Check engagement by hand.,Unchanged joint
-#877453,M3 heat set 4.5 OD x 4,#877893,26 Front carriage with probe slide guide - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877338,M3 captive hex nut,#877238,91290A120_M3x16 SHCS,-0.021407,Thread contact at captive nut. Small signed boolean residual.,Unchanged joint
-#877233,M3 x 20 socket,#877408,M3 heat set 4.5 OD x 4,0.054258,Thread envelope in insert. Check engagement by hand.,Unchanged joint
-#877468,M3 heat set 4.5 OD x 4,#877893,26 Front carriage with probe slide guide - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877343,M3 captive hex nut,#877243,91290A120_M3x16 SHCS,-0.021407,Thread contact at captive nut. Small signed boolean residual.,Unchanged joint
-#877898,66 Adjustable 3D Touch carrier - unified M3,#877463,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877898,66 Adjustable 3D Touch carrier - unified M3,#877478,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877483,M3 heat set 4.5 OD x 4,#877898,66 Adjustable 3D Touch carrier - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877488,M3 heat set 4.5 OD x 4,#877898,66 Adjustable 3D Touch carrier - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
-#877298,M3 x 16 socket,#877863,46 blower housing front - Scarab,0.83873,Screw engages blower pilot. Check plastic thread purchase.,Unchanged joint
-#877303,M3 x 16 socket,#877863,46 blower housing front - Scarab,0.83873,Screw engages blower pilot. Check plastic thread purchase.,Unchanged joint
-#1049468,42 Direct T8 flange - tap 4x M3 - L,#1048598,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
-#1049468,42 Direct T8 flange - tap 4x M3 - L,#1048603,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
-#1049468,42 Direct T8 flange - tap 4x M3 - L,#1048618,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
-#1049468,42 Direct T8 flange - tap 4x M3 - L,#1048623,M3 x 12 button,16.937732,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
-#1049483,43 Direct T8 flange - tap 4x M3 - R,#1048608,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
-#1049483,43 Direct T8 flange - tap 4x M3 - R,#1048613,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
-#1049483,43 Direct T8 flange - tap 4x M3 - R,#1048628,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
-#1049483,43 Direct T8 flange - tap 4x M3 - R,#1048633,M3 x 12 button,16.937732,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
-#877308,M3 x 40 socket,#877468,M3 heat set 4.5 OD x 4,0.015671,Thread envelope in insert. Check engagement.,Unchanged joint
-#877313,M3 x 40 socket,#877453,M3 heat set 4.5 OD x 4,0.015671,Thread envelope in insert. Check engagement.,Unchanged joint
-#877878,44 MK8 duct - M3x40 socket,#877358,M3 heat set 4.5 OD x 4,5.586677,Check heat-set knurl seating and cooling.,Unchanged joint
-#877878,44 MK8 duct - M3x40 socket,#877363,M3 heat set 4.5 OD x 4,5.586677,Check heat-set knurl seating and cooling.,Unchanged joint
-#877878,44 MK8 duct - M3x40 socket,#877368,M3 heat set 4.5 OD x 4,4.995908,Check heat-set knurl seating and cooling.,Unchanged joint
-#877878,44 MK8 duct - M3x40 socket,#877373,M3 heat set 4.5 OD x 4,4.995908,Check heat-set knurl seating and cooling.,Unchanged joint
-#877213,M3 x 12 button,#877363,M3 heat set 4.5 OD x 4,0.001834,Thread envelope in insert. Check engagement.,Unchanged joint
-#877883,45 MK8 rear - M3x12 button,#877458,M3 heat set 4.5 OD x 4,5.586683,Check heat-set knurl seating and cooling.,Unchanged joint
-#877883,45 MK8 rear - M3x12 button,#877473,M3 heat set 4.5 OD x 4,5.586683,Check heat-set knurl seating and cooling.,Unchanged joint
-#138102,M5 plain washer,#138682,11 XY drive - tension stop R,0.001724,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#138107,M5 plain washer,#138682,11 XY drive - tension stop R,0.001724,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#138112,M5 plain washer,#138682,11 XY drive - tension stop R,0.001724,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#138117,M5 plain washer,#138682,11 XY drive - tension stop R,0.001724,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#194971,Y guide 8 x 400,#138642,09 XY drive - tension stop L,0.028509,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#194971,Y guide 8 x 400,#138647,10 Stepper Mount Rear Left Clamp,0.028006,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#194976,Y guide 8 x 400,#138682,11 XY drive - tension stop R,0.027753,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#194976,Y guide 8 x 400,#138687,12 Stepper Mount Rear Right Clamp,0.028006,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#138632,05 Idler Front Left integral Y seat,#138442,Upright 1 - 441 mm,0.029148,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#138632,05 Idler Front Left integral Y seat,#138472,Crossmember X - 460 mm,0.002813,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#138632,05 Idler Front Left integral Y seat,#138477,Side rail Y - 440 mm,0.016619,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#138672,07 Idler Front Right integral Y seat,#138452,Upright 3 - 441 mm,0.029145,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#138672,07 Idler Front Right integral Y seat,#138472,Crossmember X - 460 mm,0.002813,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#138672,07 Idler Front Right integral Y seat,#138497,Side rail Y - 440 mm,0.016617,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#138672,07 Idler Front Right integral Y seat,#1063434,M2 x 8 socket,1.86715,M2 screw enters printed pilot. Tap before fitting. Check rod clearance.,R1 solid intersection
-#138672,07 Idler Front Right integral Y seat,#1063439,M2 x 8 socket,1.86715,M2 screw enters printed pilot. Tap before fitting. Check rod clearance.,R1 solid intersection
-#194991,17 Gantry left integral X sockets,#194996,18 Gantry Clamp Left - recessed M3x20,0.03181,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
-#194991,17 Gantry left integral X sockets,#1063424,M2 x 8 socket,1.86715,M2 screw enters printed pilot. Tap before fitting. Check rod clearance.,R1 solid intersection
-#194991,17 Gantry left integral X sockets,#1063429,M2 x 8 socket,1.86715,M2 screw enters printed pilot. Tap before fitting. Check rod clearance.,R1 solid intersection
-#195006,19 Gantry right integral X sockets,#195011,20 Gantry Clamp Right - recessed M3x20,0.030326,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#165499,M5 hammer nut slot 6,#166369,Upright 4 - 440 mm,0.002146,"Small surface overlap. Check for burrs, print shrinkage and free seating.",Unchanged joint
+#165504,M5 hammer nut slot 6,#166404,Crossmember X - 460 mm,0.002146,"Small surface overlap. Check for burrs, print shrinkage and free seating.",Unchanged joint
+#915537,49 extruder body - unified M3,#915287,stift 3 x 20 (1),0.005415,"Small surface overlap. Check for burrs, print shrinkage and free seating.",Unchanged joint
+#915057,M3 heat set 4.5 OD x 4,#915357,M3 Thumb Screw (1),1.051846,Thread envelope in insert. Check engagement by hand.,Unchanged joint
+#915057,M3 heat set 4.5 OD x 4,#915517,53 latch shuttle - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915062,M3 heat set 4.5 OD x 4,#915532,50 extruder motor plate - unified M3,4.938646,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915067,M3 heat set 4.5 OD x 4,#915532,50 extruder motor plate - unified M3,4.938646,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915072,M3 heat set 4.5 OD x 4,#915537,49 extruder body - unified M3,4.938646,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915077,M3 heat set 4.5 OD x 4,#915537,49 extruder body - unified M3,4.938646,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915082,M3 heat set 4.5 OD x 4,#915537,49 extruder body - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915087,M3 heat set 4.5 OD x 4,#915537,49 extruder body - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915177,M3 x 30 button,#915487,NEMA17 Short,4.556306,Motor tapped hole. Check 4.6 engagement and clearance to bottom.,Unchanged joint
+#915182,M3 x 30 button,#915487,NEMA17 Short,4.556306,Motor tapped hole. Check 4.6 engagement and clearance to bottom.,Unchanged joint
+#914882,M3 x 12 button,#915052,M3 heat set 4.5 OD x 4,0.006457,Thread envelope in insert. Check engagement by hand.,Unchanged joint
+#914887,M3 x 12 button,#915047,M3 heat set 4.5 OD x 4,0.006457,Thread envelope in insert. Check engagement by hand.,Unchanged joint
+#915572,26 Front carriage - tapered side supports and probe guide,#915092,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915572,26 Front carriage - tapered side supports and probe guide,#915097,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915572,26 Front carriage - tapered side supports and probe guide,#915102,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915572,26 Front carriage - tapered side supports and probe guide,#915107,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915572,26 Front carriage - tapered side supports and probe guide,#915112,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915572,26 Front carriage - tapered side supports and probe guide,#915117,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915572,26 Front carriage - tapered side supports and probe guide,#915122,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915572,26 Front carriage - tapered side supports and probe guide,#915127,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#914902,M3 x 12 button,#915067,M3 heat set 4.5 OD x 4,0.054135,Thread envelope in insert. Check engagement by hand.,Unchanged joint
+#915132,M3 heat set 4.5 OD x 4,#915572,26 Front carriage - tapered side supports and probe guide,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915017,M3 captive hex nut,#914917,91290A120_M3x16 SHCS,-0.021407,Thread contact at captive nut. Small signed boolean residual.,Unchanged joint
+#914912,M3 x 20 socket,#915087,M3 heat set 4.5 OD x 4,0.054258,Thread envelope in insert. Check engagement by hand.,Unchanged joint
+#915147,M3 heat set 4.5 OD x 4,#915572,26 Front carriage - tapered side supports and probe guide,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915022,M3 captive hex nut,#914922,91290A120_M3x16 SHCS,-0.021407,Thread contact at captive nut. Small signed boolean residual.,Unchanged joint
+#915577,66 Adjustable 3D Touch carrier - unified M3,#915142,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915577,66 Adjustable 3D Touch carrier - unified M3,#915157,M3 heat set 4.5 OD x 4,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915162,M3 heat set 4.5 OD x 4,#915577,66 Adjustable 3D Touch carrier - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#915167,M3 heat set 4.5 OD x 4,#915577,66 Adjustable 3D Touch carrier - unified M3,5.523432,Knurl into heat-set pilot. Verify flush seat on scrap.,Unchanged joint
+#914977,M3 x 16 socket,#915542,46 blower housing front - Scarab,0.83873,Screw engages blower pilot. Check plastic thread purchase.,Unchanged joint
+#914982,M3 x 16 socket,#915542,46 blower housing front - Scarab,0.83873,Screw engages blower pilot. Check plastic thread purchase.,Unchanged joint
+#1126021,42 T8 lift truss left - side print,#1125091,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
+#1126021,42 T8 lift truss left - side print,#1125096,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
+#1126021,42 T8 lift truss left - side print,#1125111,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
+#1126021,42 T8 lift truss left - side print,#1125116,M3 x 12 button,16.937732,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
+#1126036,43 T8 lift truss right - side print,#1125101,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
+#1126036,43 T8 lift truss right - side print,#1125106,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
+#1126036,43 T8 lift truss right - side print,#1125121,M3 x 12 button,16.937728,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
+#1126036,43 T8 lift truss right - side print,#1125126,M3 x 12 button,16.937732,T8 mount thread envelope. Tap M3 in plastic and test spring clearance and thread retention.,Unchanged joint
+#914987,M3 x 40 socket,#915147,M3 heat set 4.5 OD x 4,0.015671,Thread envelope in insert. Check engagement.,Unchanged joint
+#914992,M3 x 40 socket,#915132,M3 heat set 4.5 OD x 4,0.015671,Thread envelope in insert. Check engagement.,Unchanged joint
+#915557,44 MK8 duct - M3x40 socket,#915037,M3 heat set 4.5 OD x 4,5.586677,Check heat-set knurl seating and cooling.,Unchanged joint
+#915557,44 MK8 duct - M3x40 socket,#915042,M3 heat set 4.5 OD x 4,5.586677,Check heat-set knurl seating and cooling.,Unchanged joint
+#915557,44 MK8 duct - M3x40 socket,#915047,M3 heat set 4.5 OD x 4,4.995908,Check heat-set knurl seating and cooling.,Unchanged joint
+#915557,44 MK8 duct - M3x40 socket,#915052,M3 heat set 4.5 OD x 4,4.995908,Check heat-set knurl seating and cooling.,Unchanged joint
+#914892,M3 x 12 button,#915042,M3 heat set 4.5 OD x 4,0.001834,Thread envelope in insert. Check engagement.,Unchanged joint
+#915562,45 MK8 rear - M3x12 button,#915137,M3 heat set 4.5 OD x 4,5.586683,Check heat-set knurl seating and cooling.,Unchanged joint
+#915562,45 MK8 rear - M3x12 button,#915152,M3 heat set 4.5 OD x 4,5.586683,Check heat-set knurl seating and cooling.,Unchanged joint
+#166054,M5 plain washer,#166584,11 Arched tower rear R,0.001724,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#166059,M5 plain washer,#166584,11 Arched tower rear R,0.001724,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#166064,M5 plain washer,#166584,11 Arched tower rear R,0.001724,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#166069,M5 plain washer,#166584,11 Arched tower rear R,0.001724,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#225444,Y guide 8 x 400,#166554,9 Arched tower rear L,0.028509,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#225444,Y guide 8 x 400,#166559,10 Stepper Mount Rear Left Clamp,0.028006,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#225449,Y guide 8 x 400,#166584,11 Arched tower rear R,0.027753,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#225449,Y guide 8 x 400,#166589,12 Stepper Mount Rear Right Clamp,0.028006,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#166544,5 Arched tower front L,#166354,Upright 1 - 440 mm,0.029148,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#166544,5 Arched tower front L,#166384,Crossmember X - 460 mm,0.002813,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#166544,5 Arched tower front L,#166389,Side rail Y - 440 mm,0.016619,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#166574,7 Arched tower front R,#166364,Upright 3 - 440 mm,0.029145,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#166574,7 Arched tower front R,#166384,Crossmember X - 460 mm,0.002813,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#166574,7 Arched tower front R,#166409,Side rail Y - 440 mm,0.016617,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#166574,7 Arched tower front R,#1139941,M2 x 8 socket,1.86715,M2 screw enters printed pilot. Tap before fitting. Check rod clearance.,R1 solid intersection
+#166574,7 Arched tower front R,#1139946,M2 x 8 socket,1.86715,M2 screw enters printed pilot. Tap before fitting. Check rod clearance.,R1 solid intersection
+#225464,17 Gantry left integral X sockets,#225469,18 Gantry Clamp Left - recessed M3x20,0.03181,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection
+#225464,17 Gantry left integral X sockets,#1139931,M2 x 8 socket,1.86715,M2 screw enters printed pilot. Tap before fitting. Check rod clearance.,R1 solid intersection
+#225464,17 Gantry left integral X sockets,#1139936,M2 x 8 socket,1.86715,M2 screw enters printed pilot. Tap before fitting. Check rod clearance.,R1 solid intersection
+#225479,19 Gantry right integral X sockets,#225484,20 Gantry Clamp Right - recessed M3x20,0.030326,"Small surface overlap. Check burrs, shrinkage and free seating before tightening.",R1 solid intersection

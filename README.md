@@ -2,7 +2,7 @@
 
 ### R1 CoreXY Mechanical 3D Printer Platform
 
-![SCARAB mechanical assembly](assets/screenshots/overview.png)
+![SCARAB mechanical assembly](assets/screenshots/printer.png)
 
 **A budget-focused CoreXY mechanical platform for builders who want to understand and improve their own printer.**
 
@@ -62,7 +62,7 @@ No Python installation is needed to use this mechanical package.
 - Complete coloured STEP assembly.
 - 56 printable instances.
 - Shopping CSV and detailed Excel BOM.
-- 94-page illustrated assembly manual.
+- 139-page illustrated assembly manual.
 - Part mappings and digital check records.
 - Assembly renders and full manual previews.
 
@@ -97,7 +97,7 @@ The Afterburner and Clockwork arrangement provides an established toolhead ecosy
 | Probe | Adjustable mount for specified 3D Touch geometry |
 | Hardware | Button/socket screws, one M3 insert size, M3/M5 flat washers |
 | Printed parts | 56 instances in nine assembly folders |
-| Manual | 94 pages |
+| Manual | 139 pages covering steps 1–94 and 45 lettered sheets |
 
 ---
 
@@ -122,7 +122,7 @@ Use GitHub's Code menu and Download ZIP to obtain the whole project.
 
 | Folder | Contents |
 | --- | --- |
-| [docs](docs) | PDF manual and logo |
+| [docs](docs) | Illustrated mechanical assembly manual |
 | [cad](cad) | Coloured STEP assembly |
 | [data/bom](data/bom) | CSV shopping list and detailed Excel workbook |
 | [stl](stl) | Printed instances organized by assembly |
@@ -166,11 +166,11 @@ STL part IDs and assembly folder numbers match the manual. Gaps in those numbers
 
 ## Build Preparation
 
-1. Open the manual at page 2. Select a chapter or use PDF bookmarks. Start with pages 3–7 for fit checks, tools, cut lengths and one trial corner.
+1. Open the manual at page 2. Select a chapter or use the 22 shortcuts on sheet 2A. Read lettered sheets directly after the matching step. The hardware shown there is already counted in the main steps. Start with pages 3–7 for fit checks, tools, cut lengths and one trial corner.
 2. Use **Qty** in the shopping list or CSV and subtract what you already have. The fasteners are grouped by M5, M3 and M2. The **Specifications** tab lists BOM numbers, required quantities, spares and fit checks. Qty already includes spares. Each of the 19 loose fastener lines includes at least two extras or 10% rounded up, whichever is larger. Lines 96–98 cover backup hardware for bought assemblies. Confirm actual kit contents. Electronics, wiring and firmware are separate.
 3. Print the 56 files in the nine assembly folders once each, in mm at 100%. Left and right copies are included. Numbers are stable and have gaps. See the [print index](data/checks/Print%20crosscheck.csv) or pages 88–93. Follow the supplied print index and use the matching R1 files.
-4. Use one heat-resistant PC blend for all structural prints. This is a proposed material choice. Start with the inserts, tapped T8 arm and a bearing fit. Confirm your printer, drying, bed and enclosure can meet the selected grade’s requirements. Check large braces for distortion. See [one manufacturer's example](https://prusament.com/materials/prusament-pc-blend/). Slice before buying filament. Four 1 kg spools are an allowance, not a measured consumption. Check layer orientation, wall strength, bridges, support removal and the duct outlets in the slicer.
-5. Keep the moving bed restrained independently until the complete lift has been checked. Build the toolhead on the bench. Leave the rear cap off until both belt tails at each height and the three X bearings are in place.
+4. Use 1.75 mm ABS. Check the actual spool density and slice the whole list before printing. Print the carriage and one bed arm first to check the probe, bearing fit, support removal and flatness.
+5. Keep the moving bed restrained independently until the complete lift has been checked. Build the toolhead on the bench. Support the head against all three bearings. Fit one jaw per belt end in the order 27, 72, 73, 74. See sheets 77A–77F before routing.
 
 ---
 
@@ -195,6 +195,26 @@ Buy eight identical Ø8 × 400 mm hardened, ground smooth shafts and two unmachi
 ---
 
 
+### One-spool ABS setup
+
+The 56 parts used **874.7 cm³** of plastic in individual OrcaSlicer 2.4.2 trials, or **909.7 g at 1.04 g/cm³** including supports and brims. Multiply 874.7 by your filament density in g/cm³. Budget separately for purge, a short hinge offcut and retries. Grouping parts or changing the profile changes the total.
+
+Use the [print index](data/checks/Print%20crosscheck.csv) for each orientation, wall count, layer height, infill, slice height and estimated mass. Keep the supplied flat face down. First-layer areas and patch counts are approximate raster measurements of model extrusion paths, excluding the brim and supports. Support shares are estimates from positive extrusion moves.
+
+- The comparison used a 0.6 mm nozzle, Arachne, 0.65 mm lines, 0.62 mm outer walls and two walls except on 36–43, which use three. Use three top and bottom layers with minimum shell thickness overrides set to zero, crosshatch infill and a 0.24 mm first layer with 0.70 mm lines.
+- Use a 5 mm outer brim, zero skirt loops and automatic build-plate-only supports at 40 degrees. Use normal supports, 0.62 mm support lines, two interface layers and a top gap equal to one nominal layer. Use 4 mm base spacing except on part 26. For 26 select Snug with 5 mm spacing and leave bridges up to 12 mm unsupported.
+- The trial used 250 °C nozzle and 100 °C bed, with a 10–25% fan range and 30% overhang fan. Use the temperature and surface guidance for your ABS and printer. Avoid drafts and check lifting at the far corners on an unheated chamber build. See [ABS printing guidance](https://help.prusa3d.com/article/abs_2058).
+- Lay 36–39 and 42–43 on the broad truss side with the bores horizontal. Clear the split and insert each pair of M3 × 30 clamp screws from the outside, with the nut pockets toward the bed. Check the nut flange sits flush. Inspect the split first layer on 17, 19 and 47. Check the small teeth on 26 with a belt offcut and keep both passages of 44 clear.
+- This is a material budget for a prototype. Check layer bonding, insert pullout, frame stiffness and loaded bed-arm creep with independent bed supports. These wall counts and 10–12% infill have no verified working load. Test duct clearance and heat resistance before use.
+
+### Frame cuts and print setup
+
+Cut **8 × 440 mm** for the four side rails and four uprights, **4 × 460 mm** for the front and rear rails, plus **2 × 260 mm** and **2 × 220 mm** for the bed. With two 12 ft bars, cut 4 × 440, 2 × 460, 1 × 260 and 1 × 220 from each. Allow for saw kerf.
+
+Keep the bottom rails flush with the post bottoms. Clamp the roof rails with their undersides at 421 mm. A straightedge across the roof should clear each post by **1 mm**. This preserves the 401 mm opening for the 400 mm guides. Each foot uses three M5 × 12 buttons with washers and hammer nuts on the post. Measure 20 and 50 mm up the front or rear face and 20 mm up the outer side. A fourth M5 × 12 secures the Ø20/17 × 10 mm rubber pad to a captive hammer nut without a washer. Check the assumed 5.5 mm bore, 10.7 mm head recess and 4 mm rubber web. The screw head must clear the bench. Slide badge 71 into the front slot of the upper 460 mm rail from an open end before closing the roof. Keep all three metal angles at each corner. The one-spool configuration omits the four diagonal braces (13–16). Check frame squareness and racking before operation. Stiffness under motion has not been measured.
+
+Use the supplied STL orientations. Print 26 with the broad front pads down and the belt teeth and bearing seats up. Use a brim and removable supports beneath the overhangs. Keep the side pads intact and clear the left opening for the probe lock. Check that the three bearings seat, the slider moves and a belt offcut engages before fitting the toolhead. Print 27 and 72–74 flat with their bearing grooves up. Check the underside of the bed arms for support removal and keep supports out of the internal passages of 44.
+
 ### Z alignment marks
 
 Parts **40 and 41** (Z motor mounts) and **64 and 65** (upper 608 retainers) have alignment V notches. Motor notches are cut into the bottom of the outside flange; the upper retainers use their outside plate edge. Their apices identify the lead-screw station.
@@ -203,11 +223,21 @@ Mark **195 mm from the front cut** on each lower side rail and matching roof rai
 
 The notch is nominally 3 mm wide and 1.5 mm deep. It assists positioning along the rail. It does not establish shaft perpendicularity or correct extrusion squareness.
 
+Start with the two front cuts for the 440 mm rails, the machine-left cut for each 460 mm rail and the bottom cut for each post. Sheets 7A, 7B and 29A show the reference faces.
+
+![Base marking plan](assets/screenshots/frame-base.png)
+
+![Post faces and heights](assets/screenshots/frame-posts.png)
+
+![Roof tower positions](assets/screenshots/frame-roof.png)
+
+![Side rail layout from the front cut](assets/screenshots/z-marking.png)
+
 ![Z motor mount alignment notch](assets/screenshots/z-motor-alignment.png)
 
 ![Ribbed Z motor mount, underside](assets/screenshots/z-motor-reinforcement.png)
 
-The six bed mounts (36–39, 42, 43) have V notches along their inner tab edges. With the bed frame inverted, mark **20 / 110 / 200 mm from the front cut of each 220 mm side rail**, extend the marks onto the lower inside edge, and align front bearing / T8 nut / rear bearing mounts respectively. Check the axes as well as the marks.
+The six bed mounts (36–39, 42, 43) have V notches along their inner tab edges. With the bed frame inverted, mark **20 / 110 / 200 mm from the front cut of each 220 mm side rail**, extend the marks onto the lower inside edge, and align front bearing / T8 nut / rear bearing mounts respectively. On both the underside and the outside face, measure the screw pairs at 13/36, 103/126 and 193/216 mm from that same front cut. Check the axes as well as the marks.
 
 ![Bed mount alignment](assets/screenshots/bed-mount-alignment.png)
 
@@ -218,14 +248,14 @@ The six bed mounts (36–39, 42, 43) have V notches along their inner tab edges.
 | Manual pages | Measure from | Check |
 | --- | --- | --- |
 | 8–15, 29–36 | Bottom of posts and labelled cut ends | 500 × 480 × 441 frame. 693.1 diagonals in plan. Three metal angles in each of eight corners plus the four bed angles. |
-| 16–20, 30 | Front cut of each 440 | Smooth rods at 105 and 285. Motor and top bearing at 195. Motor shaft 32.04 in from outer side. |
+| 16–20, 30 | Front cut of each 440 | Smooth rods at 105 and 285. Motor and top bearing at 195. Motor shaft 42.04 mm inward from outer aluminium face or 32.04 from slot centre. |
 | 21–28 | Front cut of each 220 | Arm centres 20, 110 and 200. Four M3 × 12 into tapped plastic per brass flange. No inserts in these pilots. |
 | 37–39 | Post bottoms | Guides 20–420. Tr8×8 screws 39–439. Rigid couplings 23–48. Motor shaft ends at 33; screw ends at 39, leaving a 6 mm gap. |
 | 40–42 | Machine-left end of each 260 | M3 slot nuts at 10 and 250. PEEK spacers 4 high on both crossrails. |
 | 43–55 | Roof top | Y rods 38 above. X rods 14 and 64 above. Left drive belt 54.25 above and right 23.25. |
-| 56–77 | Toolhead bench | Fit 27 identical M3 inserts. Check the short liner against the actual MK8 and Clockwork before closing. |
+| 56–77 | Toolhead bench | Fit 27 identical M3 inserts. Preload the probe ear screws on 59 and both upper cartridge screws on 64B before closing the duct. Check the short liner against the actual MK8 and Clockwork before closing. |
 | 78–85 | Jaw pockets and nozzle | Route lower belt first, check both slide adjusters and test actual probe stow, deployment and trigger. |
-| 86–93 | Inventory | 292 separate screws in 11 specifications. Hardware and numbered print references. |
+| 86–93 | Inventory | 260 separate screws in 11 specifications. Hardware and numbered print references. |
 
 ---
 
@@ -233,9 +263,9 @@ The six bed mounts (36–39, 42, 43) have V notches along their inner tab edges.
 
 | Part | What to match at the shop |
 | --- | --- |
-| 2020 and slot nuts | Test both thread sizes in one offcut. The 10 × 5.8 body must turn across the 6 slot, catch both lips and clamp before the screw bottoms out. Buy 209 M5 and six M3. |
+| 2020 and slot nuts | Test both thread sizes in one offcut. The 10 × 5.8 body must turn across the 6 slot, catch both lips and clamp before the screw bottoms out. Buy 174 M5 and six M3. |
 | [Cast corners](https://electrobes.com/product/2020-aluminum-corner-for-extrusion-rod/) | 20 × 20 × 17. Check the leg thickness, slot reach and access for the key. Reject locating tabs that hold a face off the profile. |
-| [M3 inserts](https://electrobes.com/product/m3-m4-m5-heat-set-threaded-inserts/) | Ø4.5 × 4. Test one in a Ø4.05 pilot in your chosen PC blend. Check seating, thread engagement and pullout before making a full set. |
+| [M3 inserts](https://electrobes.com/product/m3-m4-m5-heat-set-threaded-inserts/) | Ø4.5 × 4. Test one in a Ø4.05 pilot in your chosen ABS. Check seating, thread engagement and pullout before making a full set. |
 | [400 mm screws](https://www.diyautomation.pk/products/t8-8-400mm-round-nut) | Right-hand Tr8×8 with four starts. Match both spring-loaded nuts. Rotate one turn and measure 8 mm of travel. A [different 400 mm product](https://hallroadlahore.pk/products/t8-400mmx8mm-threaded-rod-with-brass-nut-in-pakistan) specifies only 2 mm per turn. |
 | [Spring nut drawing, pp. 1–2](https://www.handsontec.com/dataspecs/Anti-backlash-T-nut.pdf) | Two 15 mm halves, Ø22 × 4 flange, four M3 holes on Ø16, Ø10.3 body and Ø14 follower. Match the keyed halves, test the four flange screws and compress the spring before engaging threads. The drawing gives no fixed operating preload. CAD shows a 28 mm assembled example with 2 mm tab overlap. Check the actual tabs stay engaged without bottoming and the spring moves freely in the Ø13.3 passage. |
 | [Rigid 5-to-8 mm coupling](https://www.servline.com.pk/products/gernal-items-fixed-coupling-d14-25-5-8) | Ø14 × 25 aluminium with supplied grub screws. Set 10 mm motor insertion and 9 mm lead-screw insertion. Verify actual bore depths, fixing dimensions and axial retention. CAD screw positions and M4 fixing envelopes are nominal. No loose ball is used. |
@@ -259,20 +289,29 @@ The two screws move a square bed guided by four Ø8 rods. Each upper 608 provide
 
 ## Validation Performed
 
-- R1 reopened with 980 occurrences in seven groups. The [order crosscheck](data/checks/Order%20crosscheck.csv) allocates every occurrence once. A kit or length of stock can account for several solids. The print-stock line includes the hinge offcut.
+- The assembly sequence accounts for 602 individual fasteners and inserts across 19 hardware lines. The virtual review screened straight driver access to 260 screws and sampled insertion paths. Use sheet 59 to fit the screws through the loose probe ears first. On 64B, take the upper screws from the step 66 kit. Have a slim ball-ended 2.5 mm key ready before fitting part 44. Actual key reach and fit need a bench check.
+- Use sheets 5B–5C to slice and inspect the first layers. Start with 26, 27, 36 and 47. Count successful prints toward the set. Confirm switch actuation and release on 83B before homing. The model shows initial contact roughly 1.5 mm past each nominal negative XY limit. Measure the actual trigger positions during setup.
+
+- R1 reopened with 880 occurrences in seven groups. The [order crosscheck](data/checks/Order%20crosscheck.csv) allocates every occurrence once. A kit or length of stock can account for several solids. The print-stock line includes the hinge offcut.
 - The [contact list](data/checks/Contact%20review.csv) carries forward unchanged joints and updates the modified pairs. It records nominal intersections, including the eight screw envelopes in the tapped T8 pilots. It is a fit checklist, not proof of strength or a guarantee of zero interference.
-- A nominal clearance check sampled X and Y on a 13 × 13 grid at 25 mm intervals and Z at 13 heights. No new rigid-body travel conflict was detected at those samples. Ten intermediate positions per side were checked for the rod entry sequence with rear stops parked 15 mm forward. These checks exclude flexible belt dynamics, actual switch trip points, tool access during insertion, stiffness, thermal growth and manufacturing variation. Verify a cold manual sweep before use.
-- Each exported STL was checked for one closed solid, positive volume and no detected triangle self-intersections. After matching orientation, the largest sampled surface deviation against the CAD tessellation was under 0.038 mm. This is a sampled export check only. Slicer settings and material shrinkage need separate validation.
-- The current Z update passed solid validity, placement and modified-part intersection checks. The ten revised STL meshes are closed single solids with no detected self-intersections. Shaft and lead-screw positions are retained. Physical coupling retention still requires testing.
+- A nominal rigid-body check of the retained base geometry screened pairs of parts using their swept bounds, then checked potential collisions at 25 mm intervals over 300 mm of relative motion along each relevant axis. No new rigid-body travel conflict was detected at those samples. For rod entry, park the rear stops 15 mm forward and check clearance as you insert the shafts. These checks exclude flexible belt dynamics, actual switch trip points, actual hand clearance, stiffness, thermal growth and manufacturing variation. Verify a cold manual sweep before use.
+- All 56 current STLs generated individual OrcaSlicer toolpaths at 0.20–0.28 mm layers with a 0.6 mm nozzle and automatic supports. This checks slicing only. Test support removal and fit on actual prints. Each exported STL was checked for one closed solid, positive volume and no detected triangle self-intersections. The print index lists the difference in overall dimensions against the CAD solids. Slicer settings and material shrinkage need separate validation.
+- Shaft and lead-screw positions are retained. Physical coupling retention still requires testing.
 - Test the T8 attachment carefully. The spring envelope is about Ø12.86 in a Ø13.3 passage, with roughly 0.19 mm nominal radial clearance to the nearest screw shank. Test the actual spring, brass flange, printed threads and screw retention under restraint before relying on the lift.
 
 ---
 
 ## Project Screenshots
 
-These are actual illustrations from the supplied manual. They show the design and assembly sequence, rather than a physically completed printer.
+These renders, manual illustrations and OrcaSlicer toolpaths show the R1 design before physical testing.
+
+![Rear view of the assembled printer](assets/screenshots/printer-rear.png)
+
+![Centred SCARAB badge and toolhead emblem](assets/screenshots/front-detail.png)
 
 ### Frame joints
+
+![Plain foot and rubber pad](assets/screenshots/foot.png)
 
 ![Frame joints](assets/screenshots/metal-corners.png)
 
@@ -294,6 +333,8 @@ These are actual illustrations from the supplied manual. They show the design an
 
 ### Bed stack
 
+![Spacer locations on the two horizontal rails](assets/screenshots/bed-spacers.png)
+
 ![Bed stack](assets/screenshots/bed-stack.png)
 
 ### Idler section
@@ -309,6 +350,16 @@ These are actual illustrations from the supplied manual. They show the design an
 ![Rod installation](assets/screenshots/rod-installation.png)
 
 ### Carriage
+
+Part 26 has tapered sides and uses four separate rear jaws, three LM8UU bearings and the original eight M3 × 16 socket screws. Install the captive nuts before covering the side slots. The left window gives access to the probe lock.
+
+![Toolhead face and bearing seats on part 26](assets/screenshots/carriage-detail.jpg)
+
+Print with the front pads down, the bearing channels up and a 5 mm outer brim. Use 0.20 mm layers after a 0.24 mm first layer, two walls and 12% crosshatch. The trial used 36.63 g for the part, 3.51 g for supports and 0.24 g for the brim at 1.04 g/cm³. Check the probe slide and bearing fit after support removal.
+
+![Front pads on the bed with supports hidden](assets/screenshots/carriage-orientation.jpg)
+
+![First layer, intermediate section and completed slice. Gold shows removable supports and grey shows the brim.](assets/screenshots/carriage-slice.png)
 
 ![Carriage](assets/screenshots/carriage.png)
 
@@ -330,7 +381,25 @@ These are actual illustrations from the supplied manual. They show the design an
 
 ### Belt routing
 
-![Belt routing](assets/screenshots/belt-routing.png)
+From one 5 m roll of 6 mm wide GT2, cut two 2,000 mm blanks. Mark each at **1,942 mm** from a valley to the corresponding valley 971 pitches away. The nominal model path at a 30 mm drive offset is 1,880.2 mm of straights plus 61.3 mm of wrap, including both seated ends. Check the actual fit before trimming. See sheets 77A–77F.
+
+Hold the head against the bearings. Set both shafts 29 mm behind the rear aluminium face. Fit the first jaw, route the free end and check the mark at the seated tip position with slight slack. Trim off the machine. Leave the nominal 0.2 mm tip gap shown on 77F. Seat six teeth per end and fit the second jaw. Keep the head supported until both belts are captured. Each jaw uses two existing M3 × 16 screws.
+
+![Rear view of three bearings and four belt ends](assets/screenshots/carriage-open.png)
+
+![Exploded carriage from above](assets/screenshots/carriage-exploded.png)
+
+![Exploded carriage from below and inside jaw faces](assets/screenshots/carriage-below.png)
+
+![Belt tooth engagement in section](assets/screenshots/belt-section.png)
+
+![Four separate jaws viewed from behind](assets/screenshots/belt-jaws.png)
+
+![Lower B from right jaw 27 to left jaw 72](assets/screenshots/belt-routing.png)
+
+![Upper A from left jaw 73 to right jaw 74](assets/screenshots/upper-belt.png)
+
+Each rear motor adjusts one belt. Square the beam and centre the carriage. Compare the lower left and upper right outside spans at 150 mm between front and moving toothed axles. Match repeated plucks with small adjuster movements, keeping shaft offsets within 29–33 mm. Lock and recheck. Equal pitch on matching spans compares tension. Absolute tension, retention and strength still need physical testing.
 
 ### Probe clearance
 
@@ -340,7 +409,7 @@ These are actual illustrations from the supplied manual. They show the design an
 
 ## Full Manual Preview
 
-Every page appears below. Download the PDF for full-size dimensions and navigation.
+Use the [front orientation guide](assets/screenshots/overview.png) to identify machine left and right. [Open the PDF](docs/SCARAB_300_R1_Assembly.pdf) for full-size drawings and navigation. Use sheet 57A to track the 27 inserts and sheet 83A for the manual travel check. Printed page labels match the STL index.
 
 ![Manual pages, sheet 1](assets/screenshots/manual-review-01.png)
 
@@ -357,6 +426,14 @@ Every page appears below. Download the PDF for full-size dimensions and navigati
 ![Manual pages, sheet 7](assets/screenshots/manual-review-07.png)
 
 ![Manual pages, sheet 8](assets/screenshots/manual-review-08.png)
+
+![Manual pages, sheet 9](assets/screenshots/manual-review-09.png)
+
+![Manual pages, sheet 10](assets/screenshots/manual-review-10.png)
+
+![Manual pages, sheet 11](assets/screenshots/manual-review-11.png)
+
+![Manual pages, sheet 12](assets/screenshots/manual-review-12.png)
 
 ---
 
@@ -380,4 +457,4 @@ Proposed modifications should include design files, STLs, hardware changes and e
 
 ## Release History
 
-R1 is the initial published mechanical package. Its current files include the ten Z and bed alignment notches, reinforced motor mounts with flat-bottomed motor seats, and rigid couplings without loose steel balls. Reprint parts 36–43, 64 and 65 if using the earlier R1 print files. Future releases should identify changed dimensions, BOM quantities and printed parts that need replacement. Build from one consistent release.
+The R1 base printer uses 440 mm posts, screw-mounted rubber feet, revised towers, a slide-in rail badge, a tapered three-bearing carriage and six side-printed bed arms. Use the matching STEP, print index and manual together. The base assembly excludes panels, enclosure hardware and electronics.
