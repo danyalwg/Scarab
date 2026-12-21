@@ -197,15 +197,17 @@ Buy eight identical Ø8 × 400 mm hardened, ground smooth shafts and two unmachi
 
 ### One-spool ABS setup
 
-The 56 parts used **874.7 cm³** of plastic in individual OrcaSlicer 2.4.2 trials, or **909.7 g at 1.04 g/cm³** including supports and brims. Multiply 874.7 by your filament density in g/cm³. Budget separately for purge, a short hinge offcut and retries. Grouping parts or changing the profile changes the total.
+**R1 default · 0.6 mm nozzle · 976.7 g of ABS.** Print each STL once in its supplied orientation. The 56 individual OrcaSlicer 2.4.2 slices include brims and supports. At 1.04 g/cm³, a full 1 kg spool leaves **23.3 g** for purging, hinge stock and retries. Multiply 939.1 cm³ by your ABS density in g/cm³ to estimate your own total. Recheck the slicer estimate when grouping parts or changing settings.
 
-Use the [print index](data/checks/Print%20crosscheck.csv) for each orientation, wall count, layer height, infill, slice height and estimated mass. Keep the supplied flat face down. First-layer areas and patch counts are approximate raster measurements of model extrusion paths, excluding the brim and supports. Support shares are estimates from positive extrusion moves.
+Use [the print index](data/checks/Print%20crosscheck.csv) or manual sheet 5B to set walls, top and bottom layers, infill pattern and percentage by part number. Sheet 5C shows the first layer on parts 17, 19, 47 and 64. First-layer contact areas and patch counts are estimates from model paths alone. The support percentage uses positive extrusion moves.
 
-- The comparison used a 0.6 mm nozzle, Arachne, 0.65 mm lines, 0.62 mm outer walls and two walls except on 36–43, which use three. Use three top and bottom layers with minimum shell thickness overrides set to zero, crosshatch infill and a 0.24 mm first layer with 0.70 mm lines.
-- Use a 5 mm outer brim, zero skirt loops and automatic build-plate-only supports at 40 degrees. Use normal supports, 0.62 mm support lines, two interface layers and a top gap equal to one nominal layer. Use 4 mm base spacing except on part 26. For 26 select Snug with 5 mm spacing and leave bridges up to 12 mm unsupported.
+- Choose Arachne and 0.60 mm model lines. Start with a 0.24 mm first layer at 0.70 mm line width and use 0.20 mm layers after that. Set both minimum shell thicknesses to zero. The nominal wall widths are 1.2 mm for two lines and 1.8 mm for three. Actual widths vary with the geometry.
+- Use adaptive cubic infill on 01–05, 07, 09, 11, 17, 19, 26 and 36–43. Use crosshatch on the other 37 parts. The index lists the percentage for each part.
+- Use a 5 mm outer brim with zero gap and no skirt. Enable normal automatic supports from the bed only at 40° with 0.62 mm support lines, two top interface layers, a 0.20 mm top gap and 4 mm base spacing. On 26 choose Snug, 5 mm spacing and skip support for bridges up to 12 mm. Turn supports off for 64 and 65. OrcaSlicer generated support for 30 of the 56 parts.
+- **Upper 608 retainers (64 and 65)** have a flat 9 mm body with stepped washer recesses. Place the washer side down and the wide bearing pocket up. Check both bridges for sag and the washer seats for flatness. Seat the outer race flush as shown on 29B.
 - The trial used 250 °C nozzle and 100 °C bed, with a 10–25% fan range and 30% overhang fan. Use the temperature and surface guidance for your ABS and printer. Avoid drafts and check lifting at the far corners on an unheated chamber build. See [ABS printing guidance](https://help.prusa3d.com/article/abs_2058).
 - Lay 36–39 and 42–43 on the broad truss side with the bores horizontal. Clear the split and insert each pair of M3 × 30 clamp screws from the outside, with the nut pockets toward the bed. Check the nut flange sits flush. Inspect the split first layer on 17, 19 and 47. Check the small teeth on 26 with a belt offcut and keep both passages of 44 clear.
-- This is a material budget for a prototype. Check layer bonding, insert pullout, frame stiffness and loaded bed-arm creep with independent bed supports. These wall counts and 10–12% infill have no verified working load. Test duct clearance and heat resistance before use.
+- This is a material budget for a prototype. Check layer bonding, insert pullout, frame stiffness and loaded bed-arm creep with independent bed supports. The printed parts have no verified working load. Test duct clearance and heat resistance before use.
 
 ### Frame cuts and print setup
 
@@ -295,7 +297,7 @@ The two screws move a square bed guided by four Ø8 rods. Each upper 608 provide
 - R1 reopened with 880 occurrences in seven groups. The [order crosscheck](data/checks/Order%20crosscheck.csv) allocates every occurrence once. A kit or length of stock can account for several solids. The print-stock line includes the hinge offcut.
 - The [contact list](data/checks/Contact%20review.csv) carries forward unchanged joints and updates the modified pairs. It records nominal intersections, including the eight screw envelopes in the tapped T8 pilots. It is a fit checklist, not proof of strength or a guarantee of zero interference.
 - A nominal rigid-body check of the retained base geometry screened pairs of parts using their swept bounds, then checked potential collisions at 25 mm intervals over 300 mm of relative motion along each relevant axis. No new rigid-body travel conflict was detected at those samples. For rod entry, park the rear stops 15 mm forward and check clearance as you insert the shafts. These checks exclude flexible belt dynamics, actual switch trip points, actual hand clearance, stiffness, thermal growth and manufacturing variation. Verify a cold manual sweep before use.
-- All 56 current STLs generated individual OrcaSlicer toolpaths at 0.20–0.28 mm layers with a 0.6 mm nozzle and automatic supports. This checks slicing only. Test support removal and fit on actual prints. Each exported STL was checked for one closed solid, positive volume and no detected triangle self-intersections. The print index lists the difference in overall dimensions against the CAD solids. Slicer settings and material shrinkage need separate validation.
+- All 56 current STLs generated individual OrcaSlicer toolpaths at 0.20 mm layers after a 0.24 mm first layer with a 0.6 mm nozzle and automatic supports except on 64 and 65. This checks slicing only. Test support removal and fit on actual prints. Each exported STL was checked for one closed solid, positive volume and no detected triangle self-intersections. The print index lists the difference in overall dimensions against the CAD solids. Slicer settings and material shrinkage need separate validation.
 - Shaft and lead-screw positions are retained. Physical coupling retention still requires testing.
 - Test the T8 attachment carefully. The spring envelope is about Ø12.86 in a Ø13.3 passage, with roughly 0.19 mm nominal radial clearance to the nearest screw shank. Test the actual spring, brass flange, printed threads and screw retention under restraint before relying on the lift.
 
@@ -355,7 +357,7 @@ Part 26 has tapered sides and uses four separate rear jaws, three LM8UU bearings
 
 ![Toolhead face and bearing seats on part 26](assets/screenshots/carriage-detail.jpg)
 
-Print with the front pads down, the bearing channels up and a 5 mm outer brim. Use 0.20 mm layers after a 0.24 mm first layer, two walls and 12% crosshatch. The trial used 36.63 g for the part, 3.51 g for supports and 0.24 g for the brim at 1.04 g/cm³. Check the probe slide and bearing fit after support removal.
+Print with the front pads down, the bearing channels up and a 5 mm outer brim. Use 0.20 mm layers after a 0.24 mm first layer, two walls, five top and bottom layers and 25% adaptive cubic infill. The carriage uses an estimated 44.32 g including supports and brim at 1.04 g/cm³. Check the probe slide and bearing fit after support removal.
 
 ![Front pads on the bed with supports hidden](assets/screenshots/carriage-orientation.jpg)
 

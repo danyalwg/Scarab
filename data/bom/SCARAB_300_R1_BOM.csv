@@ -50,7 +50,7 @@ Build plate,"CR-10 heated bed, 310 × 310 × 3 mm",1,"Plain Ø4.2 holes on 240 �
 ,"PEEK bed spacer, Ø10 × 4 mm, 3.4 mm bore",6,"Four fitted, two spare. Flat, equal height, heat-rated for the actual bed. Verify insulated lands and 5 mm penetration below slot face. No springs. Includes two spares.",,,,
 ,"Magnetic base, 310 × 310 × 2 mm",1,"310 × 310 finished. Wham Bam XTR 355 × 355 or equal stock trimmed before bonding. Punch four Ø10 holes at 35 and 275 from edges, in magnet only.",,,,
 ,"PEI spring steel sheet, 310 × 310 mm",1,"0.5 total nominal. No protruding clips. Verify flatness, coating, magnet compatibility and final thickness before calibration.",,,,
-Materials,"ABS, 1.75 mm, 1 kg spool",1,"56 prints, about 910 g ABS at 1.04 g/cm³ including supports and brims. Allow for purging, hinge offcut and retries. Use three walls on 36–43 and two elsewhere.",,,,
+Materials,"ABS, 1.75 mm, 1 kg spool",1,"R1 default for 56 parts with a 0.6 mm nozzle. Estimated 976.7 g at 1.04 g/cm³ including supports and brims. Only 23.3 g remain for purge, hinge and retries. See manual 5B and print index.",,,,
 ,Bearing lubricant and lead screw grease,1,"One 10 ml tube each, compatible with selected bearings and brass nuts.",,,,
 ,Water-washable PVA glue stick,1,Only if approved for the actual PEI coating and filament.,,,,
 Tools,M2 × 0.4 bottoming tap and holder,1,Tap two M2 pilots on 07 and two on 17 before fitting the switches. Stop short of the rod bores.,,,,
